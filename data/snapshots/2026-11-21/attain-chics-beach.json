@@ -1,0 +1,2641 @@
+{
+ "slug": "attain-chics-beach",
+ "name": "Attain at Chic's Beach",
+ "url": "https://www.attainchicsbeach.com/",
+ "scraped_at": "2026-11-21T21:37:31+00:00",
+ "property": {
+  "address": "4705 Windsong Dr, Virginia Beach, VA, 23455",
+  "phone": "757-460-1789"
+ },
+ "floorplans": [
+  {
+   "code": "567563",
+   "name": "C40E",
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 1366,
+   "rent_min": 2995,
+   "rent_max": 2995,
+   "units_available": 2,
+   "earliest_available": "2026-11-21",
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/31/87/31874a009fc8b7f1b6e6425a3e7bf7ca.jpg",
+   "details_url": null,
+   "lease_months": 15,
+   "specials": []
+  },
+  {
+   "code": "567565",
+   "name": "A28",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 808,
+   "rent_min": 2098,
+   "rent_max": 2098,
+   "units_available": 1,
+   "earliest_available": "2026-11-21",
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/b2/4f/b24f529069580303fcf8035c290b7c55.jpg",
+   "details_url": null,
+   "lease_months": 15,
+   "specials": []
+  },
+  {
+   "code": "567566",
+   "name": "A28S",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 892,
+   "rent_min": 2296,
+   "rent_max": 2296,
+   "units_available": 1,
+   "earliest_available": "2027-01-19",
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/5f/54/5f54fa36174879e4a8bd0d1f48d7ceaa.jpg",
+   "details_url": null,
+   "lease_months": 14,
+   "specials": []
+  },
+  {
+   "code": "567567",
+   "name": "A20K",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 912,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/df/01/df01bad40ecc316497c112981d22a539.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567568",
+   "name": "C40K",
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 1370,
+   "rent_min": 2995,
+   "rent_max": 2995,
+   "units_available": 7,
+   "earliest_available": "2026-11-21",
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/dc/54/dc54a8435597b4aac87676519e29cef2.jpg",
+   "details_url": null,
+   "lease_months": 15,
+   "specials": []
+  },
+  {
+   "code": "567569",
+   "name": "A16K",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 779,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/5c/55/5c55fa788ac74dea19c56e2091253b2f.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567570",
+   "name": "B46D",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1345,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/89/3b/893bbc16a164acf977458d1f0d19b89c.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567571",
+   "name": "B36",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1050,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/33/0e/330e1e3ce832f89762e1cadf9d094779.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567572",
+   "name": "B34",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 993,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/a1/e0/a1e09da2504e262849e92e85910eb274.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567574",
+   "name": "B30E",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1055,
+   "rent_min": 2335,
+   "rent_max": 2335,
+   "units_available": 1,
+   "earliest_available": "2026-11-21",
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/98/53/9853097d08b68a3b6a9d341eb83f59fc.jpg",
+   "details_url": null,
+   "lease_months": 15,
+   "specials": []
+  },
+  {
+   "code": "567575",
+   "name": "B28K",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1290,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/02/78/027831fcca4e09520c7c4a0458bb1263.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567576",
+   "name": "B30K",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1168,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/4a/91/4a915cb5afaa5c91e0209a86a5410252.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567577",
+   "name": "C40KA",
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 1377,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/70/c5/70c547aa69eac1931d7945893b2f8411.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567578",
+   "name": "B36S",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1121,
+   "rent_min": 2630,
+   "rent_max": 2630,
+   "units_available": 3,
+   "earliest_available": "2026-11-21",
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/46/5e/465ee65ab7a4b2516383cd1f5c1b74aa.jpg",
+   "details_url": null,
+   "lease_months": 10,
+   "specials": []
+  },
+  {
+   "code": "567579",
+   "name": "C46",
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 1345,
+   "rent_min": 2995,
+   "rent_max": 2995,
+   "units_available": 1,
+   "earliest_available": "2026-11-21",
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/d7/87/d787996dcd173de1552f37761ed7b196.jpg",
+   "details_url": null,
+   "lease_months": 15,
+   "specials": []
+  },
+  {
+   "code": "567580",
+   "name": "A28D",
+   "beds": 1.0,
+   "baths": 2.0,
+   "sqft": 1205,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/e1/47/e147eb14dc4643ff34663d189c0a2adf.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567581",
+   "name": "A3",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 558,
+   "rent_min": 1701,
+   "rent_max": 1701,
+   "units_available": 1,
+   "earliest_available": "2026-11-21",
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/8e/9c/8e9c8a776739a92b1b8132b5bc696916.jpg",
+   "details_url": null,
+   "lease_months": 15,
+   "specials": []
+  },
+  {
+   "code": "567582",
+   "name": "A4",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 597,
+   "rent_min": 1804,
+   "rent_max": 1804,
+   "units_available": 1,
+   "earliest_available": "2026-12-08",
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/0b/7b/0b7b524f1ba9d5e47ef766918a221817.jpg",
+   "details_url": null,
+   "lease_months": 15,
+   "specials": []
+  },
+  {
+   "code": "567583",
+   "name": "B1",
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 819,
+   "rent_min": 1908,
+   "rent_max": 1908,
+   "units_available": 1,
+   "earliest_available": "2027-01-23",
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/dd/df/dddf7c5947ebc6a8363670576a4e7716.jpg",
+   "details_url": null,
+   "lease_months": 15,
+   "specials": []
+  },
+  {
+   "code": "567584",
+   "name": "B2.1",
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 819,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/84/f2/84f21776591501149db4b1263aa91c8b.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567585",
+   "name": "A1",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 499,
+   "rent_min": 1640,
+   "rent_max": 1640,
+   "units_available": 1,
+   "earliest_available": "2026-11-21",
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/6b/b5/6bb52d91547497d0eb8f1ef20670038e.jpg",
+   "details_url": null,
+   "lease_months": 15,
+   "specials": []
+  },
+  {
+   "code": "567586",
+   "name": "A2.1",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 566,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://optimise2.assets-servd.host/lackadaisical-tern/production/images/168926/218346/floor-plan-images/A2.1-V.jpg?w=2400&q=82&auto=format&fit=clip&dm=1767400726&s=0683010099234f5c21003c867f06246a",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567587",
+   "name": "A1.2",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 504,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://optimise2.assets-servd.host/lackadaisical-tern/production/images/168926/218346/floor-plan-images/A1-V-A1.1-V-and-A1.2-V.jpg?w=2400&q=82&auto=format&fit=clip&dm=1767400723&s=587a7f9991074176ec4e580858dbf19e",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567588",
+   "name": "B2",
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 858,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://optimise2.assets-servd.host/lackadaisical-tern/production/images/168926/218346/floor-plan-images/B2-V-and-B2.1-V.jpg?w=2400&q=82&auto=format&fit=clip&dm=1767400752&s=b6683bdde44f19f368f589c5dcdb7f8f",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567589",
+   "name": "2.1.5A",
+   "beds": 2.0,
+   "baths": 1.5,
+   "sqft": null,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": null,
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567590",
+   "name": "2-1A",
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 827,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://optimise2.assets-servd.host/lackadaisical-tern/production/images/168926/218346/floor-plan-images/2-1A-V.jpg?w=2400&q=82&auto=format&fit=clip&dm=1767400719&s=2ef96a64c3a654ad69ef9a91834fc02f",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567591",
+   "name": "2.1.5B",
+   "beds": 2.0,
+   "baths": 1.5,
+   "sqft": null,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": null,
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567592",
+   "name": "2-2B",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 866,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://optimise2.assets-servd.host/lackadaisical-tern/production/images/168926/218346/floor-plan-images/2-2-SHOW-V-and-2-2B-V.jpg?w=2400&q=82&auto=format&fit=clip&dm=1767400721&s=c65c286ca26e0c0451b9021713399269",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567593",
+   "name": "2-2 SHOW",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 866,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://optimise2.assets-servd.host/lackadaisical-tern/production/images/168926/218346/floor-plan-images/2-2-SHOW-V-and-2-2B-V.jpg?w=2400&q=82&auto=format&fit=clip&dm=1767400721&s=c65c286ca26e0c0451b9021713399269",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567594",
+   "name": "B3",
+   "beds": 2.0,
+   "baths": 1.5,
+   "sqft": 819,
+   "rent_min": 1866,
+   "rent_max": 1866,
+   "units_available": 1,
+   "earliest_available": "2027-01-01",
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/68/70/6870b81fbfaa326d66772576b17ffcac.jpg",
+   "details_url": null,
+   "lease_months": 15,
+   "specials": []
+  },
+  {
+   "code": "567595",
+   "name": "B4",
+   "beds": 2.0,
+   "baths": 1.5,
+   "sqft": 858,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/76/9f/769f95cd39d6d5c8e9fc416ef13ee484.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567596",
+   "name": "B3E",
+   "beds": 2.0,
+   "baths": 1.5,
+   "sqft": 819,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/76/63/7663b38744633b9caa9146d54b588930.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567597",
+   "name": "B1E",
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 833,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://optimise2.assets-servd.host/lackadaisical-tern/production/images/168926/218346/floor-plan-images/B1-V-B1E-V-and-B1E-ADA-V.jpg?w=2400&q=82&auto=format&fit=clip&dm=1767400749&s=4616a6eb6a8dac50c289ae0a925eb39b",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567598",
+   "name": "B4E",
+   "beds": 2.0,
+   "baths": 1.5,
+   "sqft": 858,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/cd/28/cd285edf875cf46b2fb53c3be68b1c3f.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "567599",
+   "name": "B2E",
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 858,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/go/w3/gow3m7j8v2m/09/31/093138892120fbc6b547199c8017f588.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "815315",
+   "name": "B38",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1104,
+   "rent_min": 2492,
+   "rent_max": 2599,
+   "units_available": 5,
+   "earliest_available": "2026-11-21",
+   "image_url": "https://optimise2.assets-servd.host/lackadaisical-tern/production/images/168926/218346/floor-plan-images/B38-H-and-B28A-H.jpg?w=2400&q=82&auto=format&fit=clip&dm=1767400779&s=3cefd4ea97b741ad4458686aada7de73",
+   "details_url": null,
+   "lease_months": 14,
+   "specials": []
+  }
+ ],
+ "units": [
+  {
+   "unit_number": "101",
+   "floorplan_code": "567563",
+   "price": 2995,
+   "sqft": 1366,
+   "floor": null,
+   "building": "1",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 3137,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 4,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 5,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 6,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 7,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 8,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 9,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 10,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 11,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 12,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 13,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 14,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 15,
+     "price": 2995,
+     "total_price": 3137
+    }
+   ]
+  },
+  {
+   "unit_number": "104",
+   "floorplan_code": "567565",
+   "price": 2098,
+   "sqft": 808,
+   "floor": null,
+   "building": "1",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 2240,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2601,
+     "total_price": 2743
+    },
+    {
+     "months": 4,
+     "price": 3044,
+     "total_price": 3186
+    },
+    {
+     "months": 5,
+     "price": 3115,
+     "total_price": 3257
+    },
+    {
+     "months": 6,
+     "price": 2267,
+     "total_price": 2409
+    },
+    {
+     "months": 7,
+     "price": 2757,
+     "total_price": 2899
+    },
+    {
+     "months": 8,
+     "price": 2167,
+     "total_price": 2309
+    },
+    {
+     "months": 9,
+     "price": 2141,
+     "total_price": 2283
+    },
+    {
+     "months": 10,
+     "price": 2120,
+     "total_price": 2262
+    },
+    {
+     "months": 11,
+     "price": 2331,
+     "total_price": 2473
+    },
+    {
+     "months": 12,
+     "price": 2408,
+     "total_price": 2550
+    },
+    {
+     "months": 13,
+     "price": 2148,
+     "total_price": 2290
+    },
+    {
+     "months": 14,
+     "price": 2159,
+     "total_price": 2301
+    },
+    {
+     "months": 15,
+     "price": 2098,
+     "total_price": 2240
+    }
+   ]
+  },
+  {
+   "unit_number": "123",
+   "floorplan_code": "567563",
+   "price": 2995,
+   "sqft": 1366,
+   "floor": null,
+   "building": "1",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 3137,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 4,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 5,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 6,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 7,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 8,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 9,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 10,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 11,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 12,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 13,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 14,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 15,
+     "price": 2995,
+     "total_price": 3137
+    }
+   ]
+  },
+  {
+   "unit_number": "102",
+   "floorplan_code": "567568",
+   "price": 2995,
+   "sqft": 1370,
+   "floor": null,
+   "building": "2",
+   "available_date": "2026-11-28",
+   "apply_url": null,
+   "total_price": 3137,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 4,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 5,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 6,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 7,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 8,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 9,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 10,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 11,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 12,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 13,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 14,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 15,
+     "price": 2995,
+     "total_price": 3137
+    }
+   ]
+  },
+  {
+   "unit_number": "209",
+   "floorplan_code": "815315",
+   "price": 2554,
+   "sqft": 1104,
+   "floor": null,
+   "building": "2",
+   "available_date": "2026-11-28",
+   "apply_url": null,
+   "total_price": 2696,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 3128,
+     "total_price": 3270
+    },
+    {
+     "months": 4,
+     "price": 3963,
+     "total_price": 4105
+    },
+    {
+     "months": 5,
+     "price": 3783,
+     "total_price": 3925
+    },
+    {
+     "months": 6,
+     "price": 3634,
+     "total_price": 3776
+    },
+    {
+     "months": 7,
+     "price": 2677,
+     "total_price": 2819
+    },
+    {
+     "months": 8,
+     "price": 2640,
+     "total_price": 2782
+    },
+    {
+     "months": 9,
+     "price": 2933,
+     "total_price": 3075
+    },
+    {
+     "months": 10,
+     "price": 2589,
+     "total_price": 2731
+    },
+    {
+     "months": 11,
+     "price": 2957,
+     "total_price": 3099
+    },
+    {
+     "months": 12,
+     "price": 3455,
+     "total_price": 3597
+    },
+    {
+     "months": 13,
+     "price": 2554,
+     "total_price": 2696
+    },
+    {
+     "months": 14,
+     "price": 2554,
+     "total_price": 2696
+    },
+    {
+     "months": 15,
+     "price": 2565,
+     "total_price": 2707
+    }
+   ]
+  },
+  {
+   "unit_number": "214",
+   "floorplan_code": "815315",
+   "price": 2599,
+   "sqft": 1104,
+   "floor": null,
+   "building": "2",
+   "available_date": "2026-12-09",
+   "apply_url": null,
+   "total_price": 2741,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 4717,
+     "total_price": 4859
+    },
+    {
+     "months": 4,
+     "price": 4282,
+     "total_price": 4424
+    },
+    {
+     "months": 5,
+     "price": 3970,
+     "total_price": 4112
+    },
+    {
+     "months": 6,
+     "price": 2840,
+     "total_price": 2982
+    },
+    {
+     "months": 7,
+     "price": 2774,
+     "total_price": 2916
+    },
+    {
+     "months": 8,
+     "price": 3012,
+     "total_price": 3154
+    },
+    {
+     "months": 9,
+     "price": 2611,
+     "total_price": 2753
+    },
+    {
+     "months": 10,
+     "price": 3023,
+     "total_price": 3165
+    },
+    {
+     "months": 11,
+     "price": 3638,
+     "total_price": 3780
+    },
+    {
+     "months": 12,
+     "price": 2809,
+     "total_price": 2951
+    },
+    {
+     "months": 13,
+     "price": 2626,
+     "total_price": 2768
+    },
+    {
+     "months": 14,
+     "price": 2633,
+     "total_price": 2775
+    },
+    {
+     "months": 15,
+     "price": 2599,
+     "total_price": 2741
+    }
+   ]
+  },
+  {
+   "unit_number": "216",
+   "floorplan_code": "567578",
+   "price": 2630,
+   "sqft": 1121,
+   "floor": null,
+   "building": "2",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 2772,
+   "lease_months": 10,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 3487,
+     "total_price": 3629
+    },
+    {
+     "months": 4,
+     "price": 4194,
+     "total_price": 4336
+    },
+    {
+     "months": 5,
+     "price": 3961,
+     "total_price": 4103
+    },
+    {
+     "months": 6,
+     "price": 3762,
+     "total_price": 3904
+    },
+    {
+     "months": 7,
+     "price": 2817,
+     "total_price": 2959
+    },
+    {
+     "months": 8,
+     "price": 2768,
+     "total_price": 2910
+    },
+    {
+     "months": 9,
+     "price": 2988,
+     "total_price": 3130
+    },
+    {
+     "months": 10,
+     "price": 2630,
+     "total_price": 2772
+    },
+    {
+     "months": 11,
+     "price": 3012,
+     "total_price": 3154
+    },
+    {
+     "months": 12,
+     "price": 3590,
+     "total_price": 3732
+    },
+    {
+     "months": 13,
+     "price": 2835,
+     "total_price": 2977
+    },
+    {
+     "months": 14,
+     "price": 2663,
+     "total_price": 2805
+    },
+    {
+     "months": 15,
+     "price": 2670,
+     "total_price": 2812
+    }
+   ]
+  },
+  {
+   "unit_number": "218",
+   "floorplan_code": "815315",
+   "price": 2599,
+   "sqft": 1104,
+   "floor": null,
+   "building": "2",
+   "available_date": "2026-12-18",
+   "apply_url": null,
+   "total_price": 2741,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 4717,
+     "total_price": 4859
+    },
+    {
+     "months": 4,
+     "price": 4282,
+     "total_price": 4424
+    },
+    {
+     "months": 5,
+     "price": 3970,
+     "total_price": 4112
+    },
+    {
+     "months": 6,
+     "price": 2840,
+     "total_price": 2982
+    },
+    {
+     "months": 7,
+     "price": 2774,
+     "total_price": 2916
+    },
+    {
+     "months": 8,
+     "price": 3012,
+     "total_price": 3154
+    },
+    {
+     "months": 9,
+     "price": 2611,
+     "total_price": 2753
+    },
+    {
+     "months": 10,
+     "price": 3023,
+     "total_price": 3165
+    },
+    {
+     "months": 11,
+     "price": 3638,
+     "total_price": 3780
+    },
+    {
+     "months": 12,
+     "price": 2809,
+     "total_price": 2951
+    },
+    {
+     "months": 13,
+     "price": 2626,
+     "total_price": 2768
+    },
+    {
+     "months": 14,
+     "price": 2633,
+     "total_price": 2775
+    },
+    {
+     "months": 15,
+     "price": 2599,
+     "total_price": 2741
+    }
+   ]
+  },
+  {
+   "unit_number": "220",
+   "floorplan_code": "567568",
+   "price": 2995,
+   "sqft": 1370,
+   "floor": null,
+   "building": "2",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 3137,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 4,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 5,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 6,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 7,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 8,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 9,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 10,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 11,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 12,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 13,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 14,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 15,
+     "price": 2995,
+     "total_price": 3137
+    }
+   ]
+  },
+  {
+   "unit_number": "301",
+   "floorplan_code": "567574",
+   "price": 2335,
+   "sqft": 1055,
+   "floor": null,
+   "building": "2",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 2477,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2894,
+     "total_price": 3036
+    },
+    {
+     "months": 4,
+     "price": 3718,
+     "total_price": 3860
+    },
+    {
+     "months": 5,
+     "price": 3521,
+     "total_price": 3663
+    },
+    {
+     "months": 6,
+     "price": 3374,
+     "total_price": 3516
+    },
+    {
+     "months": 7,
+     "price": 2458,
+     "total_price": 2600
+    },
+    {
+     "months": 8,
+     "price": 2422,
+     "total_price": 2564
+    },
+    {
+     "months": 9,
+     "price": 2700,
+     "total_price": 2842
+    },
+    {
+     "months": 10,
+     "price": 2370,
+     "total_price": 2512
+    },
+    {
+     "months": 11,
+     "price": 2720,
+     "total_price": 2862
+    },
+    {
+     "months": 12,
+     "price": 3107,
+     "total_price": 3249
+    },
+    {
+     "months": 13,
+     "price": 2560,
+     "total_price": 2702
+    },
+    {
+     "months": 14,
+     "price": 2335,
+     "total_price": 2477
+    },
+    {
+     "months": 15,
+     "price": 2335,
+     "total_price": 2477
+    }
+   ]
+  },
+  {
+   "unit_number": "302",
+   "floorplan_code": "567568",
+   "price": 2995,
+   "sqft": 1370,
+   "floor": null,
+   "building": "2",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 3137,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 4,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 5,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 6,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 7,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 8,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 9,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 10,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 11,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 12,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 13,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 14,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 15,
+     "price": 2995,
+     "total_price": 3137
+    }
+   ]
+  },
+  {
+   "unit_number": "316",
+   "floorplan_code": "567578",
+   "price": 2630,
+   "sqft": 1121,
+   "floor": null,
+   "building": "2",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 2772,
+   "lease_months": 10,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 3487,
+     "total_price": 3629
+    },
+    {
+     "months": 4,
+     "price": 4194,
+     "total_price": 4336
+    },
+    {
+     "months": 5,
+     "price": 3961,
+     "total_price": 4103
+    },
+    {
+     "months": 6,
+     "price": 3762,
+     "total_price": 3904
+    },
+    {
+     "months": 7,
+     "price": 2817,
+     "total_price": 2959
+    },
+    {
+     "months": 8,
+     "price": 2768,
+     "total_price": 2910
+    },
+    {
+     "months": 9,
+     "price": 2988,
+     "total_price": 3130
+    },
+    {
+     "months": 10,
+     "price": 2630,
+     "total_price": 2772
+    },
+    {
+     "months": 11,
+     "price": 3012,
+     "total_price": 3154
+    },
+    {
+     "months": 12,
+     "price": 3590,
+     "total_price": 3732
+    },
+    {
+     "months": 13,
+     "price": 2835,
+     "total_price": 2977
+    },
+    {
+     "months": 14,
+     "price": 2663,
+     "total_price": 2805
+    },
+    {
+     "months": 15,
+     "price": 2670,
+     "total_price": 2812
+    }
+   ]
+  },
+  {
+   "unit_number": "407",
+   "floorplan_code": "567579",
+   "price": 2995,
+   "sqft": 1345,
+   "floor": null,
+   "building": "2",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 3137,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 4,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 5,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 6,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 7,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 8,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 9,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 10,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 11,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 12,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 13,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 14,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 15,
+     "price": 2995,
+     "total_price": 3137
+    }
+   ]
+  },
+  {
+   "unit_number": "420",
+   "floorplan_code": "567568",
+   "price": 2995,
+   "sqft": 1370,
+   "floor": null,
+   "building": "2",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 3137,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 4,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 5,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 6,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 7,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 8,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 9,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 10,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 11,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 12,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 13,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 14,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 15,
+     "price": 2995,
+     "total_price": 3137
+    }
+   ]
+  },
+  {
+   "unit_number": "114",
+   "floorplan_code": "815315",
+   "price": 2492,
+   "sqft": 1104,
+   "floor": null,
+   "building": "3",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 2634,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 3058,
+     "total_price": 3200
+    },
+    {
+     "months": 4,
+     "price": 3946,
+     "total_price": 4088
+    },
+    {
+     "months": 5,
+     "price": 3763,
+     "total_price": 3905
+    },
+    {
+     "months": 6,
+     "price": 3610,
+     "total_price": 3752
+    },
+    {
+     "months": 7,
+     "price": 2648,
+     "total_price": 2790
+    },
+    {
+     "months": 8,
+     "price": 2607,
+     "total_price": 2749
+    },
+    {
+     "months": 9,
+     "price": 2896,
+     "total_price": 3038
+    },
+    {
+     "months": 10,
+     "price": 2547,
+     "total_price": 2689
+    },
+    {
+     "months": 11,
+     "price": 2911,
+     "total_price": 3053
+    },
+    {
+     "months": 12,
+     "price": 3313,
+     "total_price": 3455
+    },
+    {
+     "months": 13,
+     "price": 2736,
+     "total_price": 2878
+    },
+    {
+     "months": 14,
+     "price": 2496,
+     "total_price": 2638
+    },
+    {
+     "months": 15,
+     "price": 2492,
+     "total_price": 2634
+    }
+   ]
+  },
+  {
+   "unit_number": "202",
+   "floorplan_code": "567568",
+   "price": 2995,
+   "sqft": 1370,
+   "floor": null,
+   "building": "3",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 3137,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 4,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 5,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 6,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 7,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 8,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 9,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 10,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 11,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 12,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 13,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 14,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 15,
+     "price": 2995,
+     "total_price": 3137
+    }
+   ]
+  },
+  {
+   "unit_number": "216",
+   "floorplan_code": "567578",
+   "price": 2630,
+   "sqft": 1121,
+   "floor": null,
+   "building": "3",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 2772,
+   "lease_months": 10,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 3487,
+     "total_price": 3629
+    },
+    {
+     "months": 4,
+     "price": 4194,
+     "total_price": 4336
+    },
+    {
+     "months": 5,
+     "price": 3961,
+     "total_price": 4103
+    },
+    {
+     "months": 6,
+     "price": 3762,
+     "total_price": 3904
+    },
+    {
+     "months": 7,
+     "price": 2817,
+     "total_price": 2959
+    },
+    {
+     "months": 8,
+     "price": 2768,
+     "total_price": 2910
+    },
+    {
+     "months": 9,
+     "price": 2988,
+     "total_price": 3130
+    },
+    {
+     "months": 10,
+     "price": 2630,
+     "total_price": 2772
+    },
+    {
+     "months": 11,
+     "price": 3012,
+     "total_price": 3154
+    },
+    {
+     "months": 12,
+     "price": 3590,
+     "total_price": 3732
+    },
+    {
+     "months": 13,
+     "price": 2835,
+     "total_price": 2977
+    },
+    {
+     "months": 14,
+     "price": 2663,
+     "total_price": 2805
+    },
+    {
+     "months": 15,
+     "price": 2670,
+     "total_price": 2812
+    }
+   ]
+  },
+  {
+   "unit_number": "220",
+   "floorplan_code": "567568",
+   "price": 2995,
+   "sqft": 1370,
+   "floor": null,
+   "building": "3",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 3137,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 4,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 5,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 6,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 7,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 8,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 9,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 10,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 11,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 12,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 13,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 14,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 15,
+     "price": 2995,
+     "total_price": 3137
+    }
+   ]
+  },
+  {
+   "unit_number": "312",
+   "floorplan_code": "815315",
+   "price": 2599,
+   "sqft": 1104,
+   "floor": null,
+   "building": "3",
+   "available_date": "2026-12-12",
+   "apply_url": null,
+   "total_price": 2741,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 4717,
+     "total_price": 4859
+    },
+    {
+     "months": 4,
+     "price": 4282,
+     "total_price": 4424
+    },
+    {
+     "months": 5,
+     "price": 3970,
+     "total_price": 4112
+    },
+    {
+     "months": 6,
+     "price": 2840,
+     "total_price": 2982
+    },
+    {
+     "months": 7,
+     "price": 2774,
+     "total_price": 2916
+    },
+    {
+     "months": 8,
+     "price": 3012,
+     "total_price": 3154
+    },
+    {
+     "months": 9,
+     "price": 2611,
+     "total_price": 2753
+    },
+    {
+     "months": 10,
+     "price": 3023,
+     "total_price": 3165
+    },
+    {
+     "months": 11,
+     "price": 3638,
+     "total_price": 3780
+    },
+    {
+     "months": 12,
+     "price": 2809,
+     "total_price": 2951
+    },
+    {
+     "months": 13,
+     "price": 2626,
+     "total_price": 2768
+    },
+    {
+     "months": 14,
+     "price": 2633,
+     "total_price": 2775
+    },
+    {
+     "months": 15,
+     "price": 2599,
+     "total_price": 2741
+    }
+   ]
+  },
+  {
+   "unit_number": "402",
+   "floorplan_code": "567568",
+   "price": 2995,
+   "sqft": 1370,
+   "floor": null,
+   "building": "3",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 3137,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 4,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 5,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 6,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 7,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 8,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 9,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 10,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 11,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 12,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 13,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 14,
+     "price": 2995,
+     "total_price": 3137
+    },
+    {
+     "months": 15,
+     "price": 2995,
+     "total_price": 3137
+    }
+   ]
+  },
+  {
+   "unit_number": "408",
+   "floorplan_code": "567566",
+   "price": 2296,
+   "sqft": 892,
+   "floor": null,
+   "building": "3",
+   "available_date": "2027-01-19",
+   "apply_url": null,
+   "total_price": 2438,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 4191,
+     "total_price": 4333
+    },
+    {
+     "months": 4,
+     "price": 2607,
+     "total_price": 2749
+    },
+    {
+     "months": 5,
+     "price": 3341,
+     "total_price": 3483
+    },
+    {
+     "months": 6,
+     "price": 2451,
+     "total_price": 2593
+    },
+    {
+     "months": 7,
+     "price": 2407,
+     "total_price": 2549
+    },
+    {
+     "months": 8,
+     "price": 2374,
+     "total_price": 2516
+    },
+    {
+     "months": 9,
+     "price": 2654,
+     "total_price": 2796
+    },
+    {
+     "months": 10,
+     "price": 2748,
+     "total_price": 2890
+    },
+    {
+     "months": 11,
+     "price": 2373,
+     "total_price": 2515
+    },
+    {
+     "months": 12,
+     "price": 2373,
+     "total_price": 2515
+    },
+    {
+     "months": 13,
+     "price": 2296,
+     "total_price": 2438
+    },
+    {
+     "months": 14,
+     "price": 2296,
+     "total_price": 2438
+    },
+    {
+     "months": 15,
+     "price": 2306,
+     "total_price": 2448
+    }
+   ]
+  },
+  {
+   "unit_number": "201",
+   "floorplan_code": "567582",
+   "price": 1804,
+   "sqft": 597,
+   "floor": null,
+   "building": "2337",
+   "available_date": "2026-12-08",
+   "apply_url": null,
+   "total_price": 1946,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2894,
+     "total_price": 3036
+    },
+    {
+     "months": 4,
+     "price": 2848,
+     "total_price": 2990
+    },
+    {
+     "months": 5,
+     "price": 1966,
+     "total_price": 2108
+    },
+    {
+     "months": 6,
+     "price": 1920,
+     "total_price": 2062
+    },
+    {
+     "months": 7,
+     "price": 1887,
+     "total_price": 2029
+    },
+    {
+     "months": 8,
+     "price": 1862,
+     "total_price": 2004
+    },
+    {
+     "months": 9,
+     "price": 1843,
+     "total_price": 1985
+    },
+    {
+     "months": 10,
+     "price": 2043,
+     "total_price": 2185
+    },
+    {
+     "months": 11,
+     "price": 2116,
+     "total_price": 2258
+    },
+    {
+     "months": 12,
+     "price": 1804,
+     "total_price": 1946
+    },
+    {
+     "months": 13,
+     "price": 1804,
+     "total_price": 1946
+    },
+    {
+     "months": 14,
+     "price": 1804,
+     "total_price": 1946
+    },
+    {
+     "months": 15,
+     "price": 1804,
+     "total_price": 1946
+    }
+   ]
+  },
+  {
+   "unit_number": "102",
+   "floorplan_code": "567581",
+   "price": 1701,
+   "sqft": 558,
+   "floor": null,
+   "building": "2344",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 1843,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2079,
+     "total_price": 2221
+    },
+    {
+     "months": 4,
+     "price": 2447,
+     "total_price": 2589
+    },
+    {
+     "months": 5,
+     "price": 2510,
+     "total_price": 2652
+    },
+    {
+     "months": 6,
+     "price": 1828,
+     "total_price": 1970
+    },
+    {
+     "months": 7,
+     "price": 2227,
+     "total_price": 2369
+    },
+    {
+     "months": 8,
+     "price": 1751,
+     "total_price": 1893
+    },
+    {
+     "months": 9,
+     "price": 1732,
+     "total_price": 1874
+    },
+    {
+     "months": 10,
+     "price": 1716,
+     "total_price": 1858
+    },
+    {
+     "months": 11,
+     "price": 1889,
+     "total_price": 2031
+    },
+    {
+     "months": 12,
+     "price": 1952,
+     "total_price": 2094
+    },
+    {
+     "months": 13,
+     "price": 1741,
+     "total_price": 1883
+    },
+    {
+     "months": 14,
+     "price": 1749,
+     "total_price": 1891
+    },
+    {
+     "months": 15,
+     "price": 1701,
+     "total_price": 1843
+    }
+   ]
+  },
+  {
+   "unit_number": "201",
+   "floorplan_code": "567585",
+   "price": 1640,
+   "sqft": 499,
+   "floor": null,
+   "building": "2370",
+   "available_date": "2026-11-21",
+   "apply_url": null,
+   "total_price": 1782,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2017,
+     "total_price": 2159
+    },
+    {
+     "months": 4,
+     "price": 2369,
+     "total_price": 2511
+    },
+    {
+     "months": 5,
+     "price": 2426,
+     "total_price": 2568
+    },
+    {
+     "months": 6,
+     "price": 1767,
+     "total_price": 1909
+    },
+    {
+     "months": 7,
+     "price": 2151,
+     "total_price": 2293
+    },
+    {
+     "months": 8,
+     "price": 1691,
+     "total_price": 1833
+    },
+    {
+     "months": 9,
+     "price": 1672,
+     "total_price": 1814
+    },
+    {
+     "months": 10,
+     "price": 1656,
+     "total_price": 1798
+    },
+    {
+     "months": 11,
+     "price": 1822,
+     "total_price": 1964
+    },
+    {
+     "months": 12,
+     "price": 1882,
+     "total_price": 2024
+    },
+    {
+     "months": 13,
+     "price": 1679,
+     "total_price": 1821
+    },
+    {
+     "months": 14,
+     "price": 1687,
+     "total_price": 1829
+    },
+    {
+     "months": 15,
+     "price": 1640,
+     "total_price": 1782
+    }
+   ]
+  },
+  {
+   "unit_number": "101",
+   "floorplan_code": "567583",
+   "price": 1908,
+   "sqft": 819,
+   "floor": null,
+   "building": "4716",
+   "available_date": "2027-01-23",
+   "apply_url": null,
+   "total_price": 2050,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 3543,
+     "total_price": 3685
+    },
+    {
+     "months": 4,
+     "price": 3196,
+     "total_price": 3338
+    },
+    {
+     "months": 5,
+     "price": 2097,
+     "total_price": 2239
+    },
+    {
+     "months": 6,
+     "price": 2043,
+     "total_price": 2185
+    },
+    {
+     "months": 7,
+     "price": 2313,
+     "total_price": 2455
+    },
+    {
+     "months": 8,
+     "price": 1976,
+     "total_price": 2118
+    },
+    {
+     "months": 9,
+     "price": 2306,
+     "total_price": 2448
+    },
+    {
+     "months": 10,
+     "price": 2730,
+     "total_price": 2872
+    },
+    {
+     "months": 11,
+     "price": 2128,
+     "total_price": 2270
+    },
+    {
+     "months": 12,
+     "price": 1908,
+     "total_price": 2050
+    },
+    {
+     "months": 13,
+     "price": 1908,
+     "total_price": 2050
+    },
+    {
+     "months": 14,
+     "price": 1908,
+     "total_price": 2050
+    },
+    {
+     "months": 15,
+     "price": 1908,
+     "total_price": 2050
+    }
+   ]
+  },
+  {
+   "unit_number": "101",
+   "floorplan_code": "567594",
+   "price": 1866,
+   "sqft": 819,
+   "floor": null,
+   "building": "4756",
+   "available_date": "2027-01-01",
+   "apply_url": null,
+   "total_price": 2008,
+   "lease_months": 15,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 3308,
+     "total_price": 3450
+    },
+    {
+     "months": 4,
+     "price": 3038,
+     "total_price": 3180
+    },
+    {
+     "months": 5,
+     "price": 2851,
+     "total_price": 2993
+    },
+    {
+     "months": 6,
+     "price": 2001,
+     "total_price": 2143
+    },
+    {
+     "months": 7,
+     "price": 1962,
+     "total_price": 2104
+    },
+    {
+     "months": 8,
+     "price": 2198,
+     "total_price": 2340
+    },
+    {
+     "months": 9,
+     "price": 1911,
+     "total_price": 2053
+    },
+    {
+     "months": 10,
+     "price": 2204,
+     "total_price": 2346
+    },
+    {
+     "months": 11,
+     "price": 2596,
+     "total_price": 2738
+    },
+    {
+     "months": 12,
+     "price": 2053,
+     "total_price": 2195
+    },
+    {
+     "months": 13,
+     "price": 1866,
+     "total_price": 2008
+    },
+    {
+     "months": 14,
+     "price": 1875,
+     "total_price": 2017
+    },
+    {
+     "months": 15,
+     "price": 1866,
+     "total_price": 2008
+    }
+   ]
+  }
+ ],
+ "price_basis": "base",
+ "property_specials": [
+  {
+   "title": "Receive $500 Off 1 and 2-Bedroom Homes or 1 Month Free Plus 1 Year of Internet on 3-Bedroom Homes When Moved In by December 15th!",
+   "description": "Live at the center of it all in Virginia Beach, VA"
+  }
+ ]
+}
