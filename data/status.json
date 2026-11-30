@@ -10,13 +10,13 @@
   "ok": true
  },
  "indigo-19": {
-  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.indigo19apartments.com/floorplans/azure\", waiting until \"domcontentloaded\"\n",
+  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.indigo19apartments.com/floorplans/cobalt\", waiting until \"domcontentloaded\"\n",
   "last_attempt": "2026-11-30",
   "last_success": "2026-11-21",
   "ok": false
  },
  "linkhorn-bay": {
-  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.linkhornbayapartments-prg.com/floorplans\", waiting until \"domcontentloaded\"\n",
+  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.linkhornbayapartments-prg.com/floorplans/the-elm\", waiting until \"domcontentloaded\"\n",
   "last_attempt": "2026-11-30",
   "last_success": "2026-11-21",
   "ok": false
@@ -37,15 +37,14 @@
   "ok": true
  },
  "renew-marina-shores": {
-  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.renewmarinashores.com/virginia-beach/renew-marina-shores/floorplans/arlington-690912/fp_name/occupancy_type/conventional/\", waiting until \"domcontentloaded\"\n",
+  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.renewmarinashores.com/virginia-beach/renew-marina-shores/floorplans/chesapeake-690920/fp_name/occupancy_type/conventional/\", waiting until \"domcontentloaded\"\n",
   "last_attempt": "2026-11-30",
   "last_success": "2026-11-21",
   "ok": false
  },
  "salt-meadow-bay": {
-  "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.saltmeadowbay.com/floorplans/heron\", waiting until \"domcontentloaded\"\n",
   "last_attempt": "2026-11-30",
-  "last_success": "2026-11-21",
-  "ok": false
+  "last_success": "2026-11-30",
+  "ok": true
  }
 }
