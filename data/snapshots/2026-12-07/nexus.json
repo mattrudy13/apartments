@@ -1,0 +1,436 @@
+{
+ "slug": "nexus",
+ "name": "Nexus",
+ "url": "https://liveatnexus.com/",
+ "scraped_at": "2026-12-07T14:42:00+00:00",
+ "property": {
+  "address": "548 Newtown Road, Virginia Beach, VA, 23462",
+  "phone": "757-663-5564"
+ },
+ "floorplans": [
+  {
+   "code": "755261",
+   "name": "A0",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 563,
+   "rent_min": 1791,
+   "rent_max": 2026,
+   "units_available": 2,
+   "earliest_available": "2026-12-07",
+   "image_url": "https://cdn.sightmap.com/assets/1y/wy/1ywy7020wq0/47/d9/47d9aba435265724bb3a9873a2cb3c04.jpg",
+   "details_url": null,
+   "lease_months": 14,
+   "specials": []
+  },
+  {
+   "code": "755262",
+   "name": "A1",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 739,
+   "rent_min": 1866,
+   "rent_max": 2167,
+   "units_available": 4,
+   "earliest_available": "2026-12-07",
+   "image_url": "https://cdn.sightmap.com/assets/1y/wy/1ywy7020wq0/bd/2d/bd2d97833a9574c402d1ea29cd583ad7.jpg",
+   "details_url": null,
+   "lease_months": 14,
+   "specials": []
+  },
+  {
+   "code": "755263",
+   "name": "A2",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 744,
+   "rent_min": 2133,
+   "rent_max": 2133,
+   "units_available": 2,
+   "earliest_available": "2026-12-07",
+   "image_url": "https://cdn.sightmap.com/assets/1y/wy/1ywy7020wq0/55/bb/55bbc6ea29967af0ac8702922ef79cc8.jpg",
+   "details_url": null,
+   "lease_months": 14,
+   "specials": []
+  },
+  {
+   "code": "755264",
+   "name": "A3",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 899,
+   "rent_min": 1941,
+   "rent_max": 1941,
+   "units_available": 2,
+   "earliest_available": "2027-01-28",
+   "image_url": "https://cdn.sightmap.com/assets/1y/wy/1ywy7020wq0/a3/c6/a3c65029a021368b0c5ba76a9abab236.jpg",
+   "details_url": null,
+   "lease_months": 14,
+   "specials": []
+  },
+  {
+   "code": "755265",
+   "name": "B1",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1106,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/1y/wy/1ywy7020wq0/f0/67/f067314468b8cb6e3b4a57e90d337ed3.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "755266",
+   "name": "B2",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1239,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/1y/wy/1ywy7020wq0/6d/67/6d67460b47de5e5c4f33b92ab3edb246.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "755267",
+   "name": "B3",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1157,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/1y/wy/1ywy7020wq0/86/a2/86a2e4f34b5586f7bb183e8c19207a8e.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "755268",
+   "name": "E1",
+   "beds": 0.0,
+   "baths": 1.0,
+   "sqft": 563,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://cdn.sightmap.com/assets/1y/wy/1ywy7020wq0/ed/81/ed8159c4bf1417480823f8506ddd9333.jpg",
+   "details_url": null,
+   "lease_months": null,
+   "specials": []
+  }
+ ],
+ "units": [
+  {
+   "unit_number": "546-220",
+   "floorplan_code": "755262",
+   "price": 2167,
+   "sqft": 739,
+   "floor": null,
+   "building": "546",
+   "available_date": "2026-12-07",
+   "apply_url": null,
+   "total_price": 2213,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 12,
+     "price": 2257,
+     "total_price": 2303
+    },
+    {
+     "months": 13,
+     "price": 2186,
+     "total_price": 2232
+    },
+    {
+     "months": 14,
+     "price": 2167,
+     "total_price": 2213
+    }
+   ]
+  },
+  {
+   "unit_number": "546-320",
+   "floorplan_code": "755262",
+   "price": 2167,
+   "sqft": 739,
+   "floor": null,
+   "building": "546",
+   "available_date": "2026-12-07",
+   "apply_url": null,
+   "total_price": 2213,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 12,
+     "price": 2257,
+     "total_price": 2303
+    },
+    {
+     "months": 13,
+     "price": 2186,
+     "total_price": 2232
+    },
+    {
+     "months": 14,
+     "price": 2167,
+     "total_price": 2213
+    }
+   ]
+  },
+  {
+   "unit_number": "546-432",
+   "floorplan_code": "755264",
+   "price": 1941,
+   "sqft": 899,
+   "floor": null,
+   "building": "546",
+   "available_date": "2027-01-28",
+   "apply_url": null,
+   "total_price": 1987,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 12,
+     "price": 1941,
+     "total_price": 1987
+    },
+    {
+     "months": 13,
+     "price": 1941,
+     "total_price": 1987
+    },
+    {
+     "months": 14,
+     "price": 1941,
+     "total_price": 1987
+    }
+   ]
+  },
+  {
+   "unit_number": "552-228",
+   "floorplan_code": "755261",
+   "price": 2026,
+   "sqft": 563,
+   "floor": null,
+   "building": "552",
+   "available_date": "2026-12-07",
+   "apply_url": null,
+   "total_price": 2072,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 12,
+     "price": 2109,
+     "total_price": 2155
+    },
+    {
+     "months": 13,
+     "price": 2044,
+     "total_price": 2090
+    },
+    {
+     "months": 14,
+     "price": 2026,
+     "total_price": 2072
+    }
+   ]
+  },
+  {
+   "unit_number": "552-328",
+   "floorplan_code": "755261",
+   "price": 1791,
+   "sqft": 563,
+   "floor": null,
+   "building": "552",
+   "available_date": "2027-02-12",
+   "apply_url": null,
+   "total_price": 1837,
+   "lease_months": 13,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 12,
+     "price": 1791,
+     "total_price": 1837
+    },
+    {
+     "months": 13,
+     "price": 1791,
+     "total_price": 1837
+    },
+    {
+     "months": 14,
+     "price": 1795,
+     "total_price": 1841
+    }
+   ]
+  },
+  {
+   "unit_number": "552-424",
+   "floorplan_code": "755263",
+   "price": 2133,
+   "sqft": 744,
+   "floor": null,
+   "building": "552",
+   "available_date": "2026-12-07",
+   "apply_url": null,
+   "total_price": 2179,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 12,
+     "price": 2221,
+     "total_price": 2267
+    },
+    {
+     "months": 13,
+     "price": 2152,
+     "total_price": 2198
+    },
+    {
+     "months": 14,
+     "price": 2133,
+     "total_price": 2179
+    }
+   ]
+  },
+  {
+   "unit_number": "550-202",
+   "floorplan_code": "755262",
+   "price": 1866,
+   "sqft": 739,
+   "floor": null,
+   "building": "550",
+   "available_date": "2026-12-21",
+   "apply_url": null,
+   "total_price": 1912,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 12,
+     "price": 2198,
+     "total_price": 2244
+    },
+    {
+     "months": 13,
+     "price": 2129,
+     "total_price": 2175
+    },
+    {
+     "months": 14,
+     "price": 1866,
+     "total_price": 1912
+    }
+   ]
+  },
+  {
+   "unit_number": "550-301",
+   "floorplan_code": "755262",
+   "price": 1866,
+   "sqft": 739,
+   "floor": null,
+   "building": "550",
+   "available_date": "2027-01-07",
+   "apply_url": null,
+   "total_price": 1912,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 12,
+     "price": 2151,
+     "total_price": 2197
+    },
+    {
+     "months": 13,
+     "price": 2129,
+     "total_price": 2175
+    },
+    {
+     "months": 14,
+     "price": 1866,
+     "total_price": 1912
+    }
+   ]
+  },
+  {
+   "unit_number": "550-409",
+   "floorplan_code": "755263",
+   "price": 2133,
+   "sqft": 744,
+   "floor": null,
+   "building": "550",
+   "available_date": "2026-12-07",
+   "apply_url": null,
+   "total_price": 2179,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 12,
+     "price": 2221,
+     "total_price": 2267
+    },
+    {
+     "months": 13,
+     "price": 2152,
+     "total_price": 2198
+    },
+    {
+     "months": 14,
+     "price": 2133,
+     "total_price": 2179
+    }
+   ]
+  },
+  {
+   "unit_number": "550-410",
+   "floorplan_code": "755264",
+   "price": 1941,
+   "sqft": 899,
+   "floor": null,
+   "building": "550",
+   "available_date": "2027-01-30",
+   "apply_url": null,
+   "total_price": 1987,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 12,
+     "price": 1941,
+     "total_price": 1987
+    },
+    {
+     "months": 13,
+     "price": 1941,
+     "total_price": 1987
+    },
+    {
+     "months": 14,
+     "price": 1941,
+     "total_price": 1987
+    }
+   ]
+  }
+ ],
+ "price_basis": "base",
+ "property_specials": []
+}
