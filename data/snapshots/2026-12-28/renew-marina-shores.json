@@ -1,0 +1,722 @@
+{
+ "slug": "renew-marina-shores",
+ "name": "ReNew Marina Shores",
+ "url": "https://www.renewmarinashores.com/",
+ "scraped_at": "2026-12-28T14:03:36+00:00",
+ "property": {
+  "address": "2257 Willow Oak Cir., Virginia Beach, 23451",
+  "phone": "866-203-4610"
+ },
+ "floorplans": [
+  {
+   "code": "690912",
+   "name": "Arlington",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 662,
+   "rent_min": null,
+   "rent_max": null,
+   "units_available": 0,
+   "earliest_available": null,
+   "image_url": "https://medialibrarycfo.entrata.com/3482/MLv3/4/22/2025/07/23/092552/6880ff00df4e22.65415297767.png",
+   "details_url": "https://www.renewmarinashores.com/virginia-beach/renew-marina-shores/floorplans/arlington-690912/fp_name/occupancy_type/conventional/",
+   "lease_months": null,
+   "specials": []
+  },
+  {
+   "code": "690916",
+   "name": "Athens",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 730,
+   "rent_min": 1724,
+   "rent_max": 2624,
+   "units_available": 3,
+   "earliest_available": "2027-01-26",
+   "image_url": "https://medialibrarycfo.entrata.com/3482/MLv3/4/22/2025/07/23/092653/6880ff3ce864c0.45939318833.png",
+   "details_url": "https://www.renewmarinashores.com/virginia-beach/renew-marina-shores/floorplans/athens-690916/fp_name/occupancy_type/conventional/",
+   "lease_months": 14,
+   "specials": []
+  },
+  {
+   "code": "690914",
+   "name": "Arlington Loft",
+   "beds": 1.0,
+   "baths": 1.0,
+   "sqft": 784,
+   "rent_min": 2154,
+   "rent_max": 3074,
+   "units_available": 1,
+   "earliest_available": "2027-03-05",
+   "image_url": "https://medialibrarycfo.entrata.com/3482/MLv3/4/22/2023/02/03/114947/63dd574bb31c66.50055838349.png",
+   "details_url": "https://www.renewmarinashores.com/virginia-beach/renew-marina-shores/floorplans/arlington-loft-690914/fp_name/occupancy_type/conventional/",
+   "lease_months": 14,
+   "specials": []
+  },
+  {
+   "code": "690918",
+   "name": "Baltimore",
+   "beds": 2.0,
+   "baths": 1.0,
+   "sqft": 859,
+   "rent_min": 2214,
+   "rent_max": 3294,
+   "units_available": 3,
+   "earliest_available": "2026-12-28",
+   "image_url": "https://medialibrarycfo.entrata.com/3482/MLv3/4/22/2025/07/23/112207/68811a3f832542.04728829791.png",
+   "details_url": "https://www.renewmarinashores.com/virginia-beach/renew-marina-shores/floorplans/baltimore-690918/fp_name/occupancy_type/conventional/",
+   "lease_months": 14,
+   "specials": []
+  },
+  {
+   "code": "690920",
+   "name": "Chesapeake",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1078,
+   "rent_min": 2264,
+   "rent_max": 3254,
+   "units_available": 5,
+   "earliest_available": "2026-12-28",
+   "image_url": "https://medialibrarycfo.entrata.com/3482/MLv3/4/22/2025/07/23/112244/68811a64afb2e1.28343243208.png",
+   "details_url": "https://www.renewmarinashores.com/virginia-beach/renew-marina-shores/floorplans/chesapeake-690920/fp_name/occupancy_type/conventional/",
+   "lease_months": 14,
+   "specials": []
+  },
+  {
+   "code": "690922",
+   "name": "Chesapeake Loft",
+   "beds": 2.0,
+   "baths": 2.0,
+   "sqft": 1234,
+   "rent_min": 2484,
+   "rent_max": 3484,
+   "units_available": 2,
+   "earliest_available": "2027-03-13",
+   "image_url": "https://medialibrarycfo.entrata.com/3482/MLv3/4/22/2025/07/23/112318/68811a86154e68.12320528805.png",
+   "details_url": "https://www.renewmarinashores.com/virginia-beach/renew-marina-shores/floorplans/chesapeake-loft-690922/fp_name/occupancy_type/conventional/",
+   "lease_months": 14,
+   "specials": []
+  },
+  {
+   "code": "690924",
+   "name": "Dover",
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 1202,
+   "rent_min": 2314,
+   "rent_max": 3274,
+   "units_available": 5,
+   "earliest_available": "2026-12-28",
+   "image_url": "https://medialibrarycfo.entrata.com/3482/MLv3/4/22/2025/07/23/112747/68811b936ee653.84361073882.png",
+   "details_url": "https://www.renewmarinashores.com/virginia-beach/renew-marina-shores/floorplans/dover-690924/fp_name/occupancy_type/conventional/",
+   "lease_months": 14,
+   "specials": []
+  },
+  {
+   "code": "690926",
+   "name": "Douglas",
+   "beds": 3.0,
+   "baths": 2.0,
+   "sqft": 1316,
+   "rent_min": 2614,
+   "rent_max": 3834,
+   "units_available": 4,
+   "earliest_available": "2026-12-28",
+   "image_url": "https://medialibrarycfo.entrata.com/3482/MLv3/4/22/2025/07/23/112823/68811bb7d33869.53534152958.png",
+   "details_url": "https://www.renewmarinashores.com/virginia-beach/renew-marina-shores/floorplans/douglas-690926/fp_name/occupancy_type/conventional/",
+   "lease_months": 14,
+   "specials": []
+  }
+ ],
+ "units": [
+  {
+   "unit_number": "302",
+   "floorplan_code": "690916",
+   "price": 1724,
+   "sqft": 730,
+   "floor": null,
+   "building": "2220",
+   "available_date": "2027-03-24",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2034,
+     "total_price": null
+    },
+    {
+     "months": 4,
+     "price": 2004,
+     "total_price": null
+    },
+    {
+     "months": 5,
+     "price": 1964,
+     "total_price": null
+    },
+    {
+     "months": 6,
+     "price": 2464,
+     "total_price": null
+    },
+    {
+     "months": 7,
+     "price": 2404,
+     "total_price": null
+    },
+    {
+     "months": 8,
+     "price": 2234,
+     "total_price": null
+    },
+    {
+     "months": 9,
+     "price": 1954,
+     "total_price": null
+    },
+    {
+     "months": 10,
+     "price": 1874,
+     "total_price": null
+    },
+    {
+     "months": 11,
+     "price": 1884,
+     "total_price": null
+    },
+    {
+     "months": 12,
+     "price": 1724,
+     "total_price": null
+    },
+    {
+     "months": 13,
+     "price": 1724,
+     "total_price": null
+    },
+    {
+     "months": 14,
+     "price": 1724,
+     "total_price": null
+    },
+    {
+     "months": 15,
+     "price": 1734,
+     "total_price": null
+    }
+   ]
+  },
+  {
+   "unit_number": "207",
+   "floorplan_code": "690916",
+   "price": 1974,
+   "sqft": 730,
+   "floor": null,
+   "building": "2265",
+   "available_date": "2027-01-26",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2334,
+     "total_price": null
+    },
+    {
+     "months": 4,
+     "price": 2294,
+     "total_price": null
+    },
+    {
+     "months": 5,
+     "price": 2254,
+     "total_price": null
+    },
+    {
+     "months": 6,
+     "price": 2234,
+     "total_price": null
+    },
+    {
+     "months": 7,
+     "price": 2174,
+     "total_price": null
+    },
+    {
+     "months": 8,
+     "price": 2624,
+     "total_price": null
+    },
+    {
+     "months": 9,
+     "price": 2504,
+     "total_price": null
+    },
+    {
+     "months": 10,
+     "price": 2334,
+     "total_price": null
+    },
+    {
+     "months": 11,
+     "price": 2134,
+     "total_price": null
+    },
+    {
+     "months": 12,
+     "price": 2114,
+     "total_price": null
+    },
+    {
+     "months": 13,
+     "price": 2134,
+     "total_price": null
+    },
+    {
+     "months": 14,
+     "price": 1974,
+     "total_price": null
+    },
+    {
+     "months": 15,
+     "price": 1994,
+     "total_price": null
+    }
+   ]
+  },
+  {
+   "unit_number": "308",
+   "floorplan_code": "690916",
+   "price": 1974,
+   "sqft": 730,
+   "floor": null,
+   "building": "2200",
+   "available_date": "2027-01-31",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2334,
+     "total_price": null
+    },
+    {
+     "months": 4,
+     "price": 2294,
+     "total_price": null
+    },
+    {
+     "months": 5,
+     "price": 2254,
+     "total_price": null
+    },
+    {
+     "months": 6,
+     "price": 2234,
+     "total_price": null
+    },
+    {
+     "months": 7,
+     "price": 2174,
+     "total_price": null
+    },
+    {
+     "months": 8,
+     "price": 2624,
+     "total_price": null
+    },
+    {
+     "months": 9,
+     "price": 2504,
+     "total_price": null
+    },
+    {
+     "months": 10,
+     "price": 2334,
+     "total_price": null
+    },
+    {
+     "months": 11,
+     "price": 2134,
+     "total_price": null
+    },
+    {
+     "months": 12,
+     "price": 2114,
+     "total_price": null
+    },
+    {
+     "months": 13,
+     "price": 2134,
+     "total_price": null
+    },
+    {
+     "months": 14,
+     "price": 1974,
+     "total_price": null
+    },
+    {
+     "months": 15,
+     "price": 1994,
+     "total_price": null
+    }
+   ]
+  },
+  {
+   "unit_number": "310",
+   "floorplan_code": "690914",
+   "price": 2154,
+   "sqft": 784,
+   "floor": null,
+   "building": "2208",
+   "available_date": "2027-03-05",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": [
+    {
+     "months": 3,
+     "price": 2534,
+     "total_price": null
+    },
+    {
+     "months": 4,
+     "price": 2494,
+     "total_price": null
+    },
+    {
+     "months": 5,
+     "price": 2454,
+     "total_price": null
+    },
+    {
+     "months": 6,
+     "price": 3074,
+     "total_price": null
+    },
+    {
+     "months": 7,
+     "price": 3004,
+     "total_price": null
+    },
+    {
+     "months": 8,
+     "price": 2784,
+     "total_price": null
+    },
+    {
+     "months": 9,
+     "price": 2444,
+     "total_price": null
+    },
+    {
+     "months": 10,
+     "price": 2334,
+     "total_price": null
+    },
+    {
+     "months": 11,
+     "price": 2354,
+     "total_price": null
+    },
+    {
+     "months": 12,
+     "price": 2154,
+     "total_price": null
+    },
+    {
+     "months": 13,
+     "price": 2154,
+     "total_price": null
+    },
+    {
+     "months": 14,
+     "price": 2154,
+     "total_price": null
+    },
+    {
+     "months": 15,
+     "price": 2164,
+     "total_price": null
+    }
+   ]
+  },
+  {
+   "unit_number": "107",
+   "floorplan_code": "690918",
+   "price": 2214,
+   "sqft": 859,
+   "floor": null,
+   "building": "2212",
+   "available_date": "2027-01-06",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "104",
+   "floorplan_code": "690918",
+   "price": 2214,
+   "sqft": 859,
+   "floor": null,
+   "building": "2241",
+   "available_date": "2027-03-10",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "107",
+   "floorplan_code": "690918",
+   "price": 2224,
+   "sqft": 859,
+   "floor": null,
+   "building": "2221",
+   "available_date": "2026-12-28",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "209",
+   "floorplan_code": "690920",
+   "price": 2264,
+   "sqft": 1078,
+   "floor": null,
+   "building": "2228",
+   "available_date": "2026-12-28",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "203",
+   "floorplan_code": "690920",
+   "price": 2324,
+   "sqft": 1078,
+   "floor": null,
+   "building": "2220",
+   "available_date": "2026-12-28",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "209",
+   "floorplan_code": "690920",
+   "price": 2324,
+   "sqft": 1078,
+   "floor": null,
+   "building": "2220",
+   "available_date": "2027-01-07",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "101",
+   "floorplan_code": "690920",
+   "price": 2324,
+   "sqft": 1078,
+   "floor": null,
+   "building": "2241",
+   "available_date": "2027-01-30",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "201",
+   "floorplan_code": "690920",
+   "price": 2324,
+   "sqft": 1078,
+   "floor": null,
+   "building": "2220",
+   "available_date": "2027-03-13",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "304",
+   "floorplan_code": "690922",
+   "price": 2484,
+   "sqft": 1234,
+   "floor": null,
+   "building": "2208",
+   "available_date": "2027-03-13",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "306",
+   "floorplan_code": "690922",
+   "price": 2504,
+   "sqft": 1234,
+   "floor": null,
+   "building": "2228",
+   "available_date": "2027-03-20",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "302",
+   "floorplan_code": "690924",
+   "price": 2314,
+   "sqft": 1202,
+   "floor": null,
+   "building": "2200",
+   "available_date": "2026-12-28",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "202",
+   "floorplan_code": "690924",
+   "price": 2314,
+   "sqft": 1202,
+   "floor": null,
+   "building": "2209",
+   "available_date": "2026-12-28",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "202",
+   "floorplan_code": "690924",
+   "price": 2314,
+   "sqft": 1202,
+   "floor": null,
+   "building": "2268",
+   "available_date": "2026-12-28",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "309",
+   "floorplan_code": "690924",
+   "price": 2344,
+   "sqft": 1202,
+   "floor": null,
+   "building": "2261",
+   "available_date": "2026-12-28",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "202",
+   "floorplan_code": "690924",
+   "price": 2344,
+   "sqft": 1202,
+   "floor": null,
+   "building": "2212",
+   "available_date": "2026-12-28",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "206",
+   "floorplan_code": "690926",
+   "price": 2614,
+   "sqft": 1316,
+   "floor": null,
+   "building": "2200",
+   "available_date": "2026-12-28",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "208",
+   "floorplan_code": "690926",
+   "price": 2624,
+   "sqft": 1316,
+   "floor": null,
+   "building": "2205",
+   "available_date": "2026-12-28",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "205",
+   "floorplan_code": "690926",
+   "price": 2634,
+   "sqft": 1316,
+   "floor": null,
+   "building": "2265",
+   "available_date": "2027-01-31",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  },
+  {
+   "unit_number": "206",
+   "floorplan_code": "690926",
+   "price": 2664,
+   "sqft": 1316,
+   "floor": null,
+   "building": "2261",
+   "available_date": "2026-12-28",
+   "apply_url": null,
+   "total_price": null,
+   "lease_months": 14,
+   "specials": [],
+   "lease_options": []
+  }
+ ],
+ "price_basis": "total",
+ "property_specials": []
+}
