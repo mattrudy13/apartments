@@ -1,6 +1,6 @@
 # Price Trends Page Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [x]`) syntax for tracking.
 
 **Goal:** A `trends.html` page showing each floorplan's price over time, with a chart and a raw price table per complex.
 
@@ -36,12 +36,12 @@
 **Interfaces:** Produces `NAME_KEYED_SCRAPERS = {"g5"}` and `use_plan_names(snap: dict) -> None`, called by
 `prepare_history` when `cfg["scraper"]` is in the set. Safe to call twice.
 
-- [ ] Failing tests: two pulls, plan "Explorer" with code "1" then "2", `scraper: g5` →
+- [x] Failing tests: two pulls, plan "Explorer" with code "1" then "2", `scraper: g5` →
   `detail["floorplans"][0]["code"] == "Explorer"`, its `floorplan_history` has 2 points, and `low`/`high`
   span both pulls. Two plans sharing a name in one pull keep codes "1" and "2". Another scraper's codes don't change.
-- [ ] Run `pytest tests/test_build.py -q`: the new tests fail
-- [ ] Implement; rewrite `floorplans[].code` and `units[].floorplan_code` together
-- [ ] Run again: pass. Commit `fix(build): keep Columbus Station plan ids stable`
+- [x] Run `pytest tests/test_build.py -q`: the new tests fail
+- [x] Implement; rewrite `floorplans[].code` and `units[].floorplan_code` together
+- [x] Run again: pass. Commit `fix(build): keep Columbus Station plan ids stable`
 
 ### Task 2: Trend data
 
@@ -56,11 +56,11 @@
   `net`/`listed` line up with `dates`, `None` when not listed.
 - `site/data/trends.json` = `{"complexes": [...]}`, written by `build()`.
 
-- [ ] Failing tests for `same_plan_change`: cheap plan leaving → 0; new plan → 0; two plans +10% and 0% → 4.9;
+- [x] Failing tests for `same_plan_change`: cheap plan leaving → 0; new plan → 0; two plans +10% and 0% → 4.9;
   a plan returning after a gap with the same +10% as the rest → stays 10.0; nothing listed → `None`
-- [ ] Failing tests for `complex_trends`: IDs change but names match; net vs listed with a special; cheapest unit per
+- [x] Failing tests for `complex_trends`: IDs change but names match; net vs listed with a special; cheapest unit per
   plan; `unit_history_since`; rough rule; studios and 3 BR left out; Review Focus 2 to 5
-- [ ] Implement, run all tests, commit `feat(build): add same-floorplan price trends`
+- [x] Implement, run all tests, commit `feat(build): add same-floorplan price trends`
 
 ### Task 3: The page
 
@@ -69,16 +69,16 @@
 **Interfaces:** Consumes `trends.json`. Produces `mountChart(canvas, make)` (taken out of `lineChart`),
 `planChart(canvas, opts)` and `renderTrends()`, for `body[data-page="trends"]`.
 
-- [ ] Switches, small cards sorted by change (biggest drop first), shared dollar and date scales, dashed gaps
-- [ ] Opened card: Chart / Table switch, plan list that picks the blue line, table with a pinned name column that
+- [x] Switches, small cards sorted by change (biggest drop first), shared dollar and date scales, dashed gaps
+- [x] Opened card: Chart / Table switch, plan list that picks the blue line, table with a pinned name column that
   starts scrolled to the newest pull, link to the complex page
-- [ ] "No 1 bedrooms at ..." line, rough / stale / "fees not listed" labels
-- [ ] Check with Playwright on real data: light and dark, 1300px and 390px; no console errors, no sideways page
+- [x] "No 1 bedrooms at ..." line, rough / stale / "fees not listed" labels
+- [x] Check with Playwright on real data: light and dark, 1300px and 390px; no console errors, no sideways page
   scroll; clicks for each switch, open, pick a plan, table; existing pages still draw their charts
-- [ ] Commit `feat(site): add price trends page`
+- [x] Commit `feat(site): add price trends page`
 
 ### Task 4: Docs and release
 
-- [ ] Update `CLAUDE.md`, `ENHANCEMENTS.md`, `README.md` if it lists pages; commit `docs: ...`
+- [x] Update `CLAUDE.md`, `ENHANCEMENTS.md`, `README.md` if it lists pages; commit `docs: ...`
 - [ ] Push, confirm the Actions run passes and the live page loads
 - [ ] Update the project tracker

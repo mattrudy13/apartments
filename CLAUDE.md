@@ -62,6 +62,9 @@ Working end to end:
   the snapshot saved. So the term requests still trip ReNew's rate limit, but no longer cost the
   snapshot. "Fewer ReNew page loads" isn't needed unless page loads get challenged again.
 
+- Added 2026-12-31: **Price trends** page (`trends.html`, see "Price trends" below), and Columbus
+  Station's floorplan codes are now its plan names (its site ids change every pull).
+
 Next steps: see ENHANCEMENTS.md.
 Daily pulls are a one-liner (`scripts/install_schedule.sh daily`) if wanted.
 
@@ -71,14 +74,15 @@ Daily pulls are a one-liner (`scripts/install_schedule.sh daily`) if wanted.
   parse helpers), one module per platform exposing `scrape(cfg, today)`, `run.py` (CLI,
   writes `data/snapshots/<date>/<slug>.json` and `data/status.json`).
 - `build.py` — aggregates snapshots into `site/data/summary.json`, `site/data/<slug>.json` and
-  `site/data/viable.json` (gitignored; CI regenerates it).
+  `site/data/viable.json` and `site/data/trends.json` (gitignored; CI regenerates them).
 - `viable.yaml` — what counts as a viable unit (see "Viable units" below).
-- `site/` — static vanilla JS + Chart.js (cdnjs); `app.js` serves all three pages via `body[data-page]`:
-  `viable` (index.html, `renderViable`), `all` (all.html, `renderAll`), `complex` (complex.html).
+- `site/` — static vanilla JS + Chart.js (cdnjs); `app.js` serves all four pages via `body[data-page]`:
+  `viable` (index.html, `renderViable`), `all` (all.html, `renderAll`), `complex` (complex.html),
+  `trends` (trends.html, `renderTrends`).
 - `tests/` — parser tests against saved pages/JSON in `tests/fixtures/` (`test_parsers.py`),
   build logic (`test_build.py`), the email digest (`test_alerts.py`), specials parsing (`test_specials.py`), banner parsing
   (`test_banners.py`, small hand-trimmed fixtures), the Browser pause (`test_fetch.py`) and the
-  retry selection (`test_run.py`); 104 tests.
+  retry selection (`test_run.py`), price trends (`test_trends.py`); 123 tests.
   Fixtures are scrubbed of site API keys (GitHub push protection rejected a SightMap page
   with a Mapbox token; don't commit raw embed pages). `pytest.ini` puts the repo
   root on the path (plain `pytest` failed in CI without it).
@@ -249,6 +253,9 @@ plain request each for their homepage banner.
   for floorplans, then `units(floorplanId)` per plan with units. The `g5-cl-...` URN is in
   the page HTML. Queries in `g5.py` are trimmed copies of the site's; units limit raised
   from 9 to 100. Plans show a rate range even with 0 units (ignored when nothing's available).
+- **Floorplan ids change on every pull**, so `build.use_plan_names` (via `prepare_history`, for
+  `NAME_KEYED_SCRAPERS`) uses plan names as codes for old and new snapshots. Before 2026-12-31 its
+  90-day range covered only the latest pull and starred floorplans stopped matching each week.
 - Apply URLs carry a widget tail (`&SearchUrl=...{widget.moveInDate...}`), trimmed.
 
 ## Verified browser behavior (ReNew's Cloudflare, from the Mac)
@@ -409,6 +416,23 @@ plain request each for their homepage banner.
   `build.unit_key`) and `<slug>|fp|<code>`. Entries store a label and last price so units that
   stop being listed still show as "No longer listed (last $X)". Storage failures fall back to
   memory. Attain-style source switches change unit keys, which would orphan starred units.
+
+## Price trends
+
+- `trends.html`, from `build.complex_trends` (spec and plan in `docs/superpowers/`). 1 and 2 BR at every
+  complex, no $1,900 limit, starting at `unit_history_since`. Each line is a floorplan's cheapest unit:
+  `monthly` ("After specials") or the total/price before specials ("Listed price").
+- Why not "cheapest 1 BR": it jumps when the mix of listed plans changes. Attain's went $1,770 to $2,512
+  in one week (Dec 14 to 21) mostly because only the large A28S was left. The overview's Trends card and
+  the complex pages' bedroom chart still use the cheapest price, so they still jump.
+- `build.same_plan_change` is the ▲▼ number: each plan's log change since it was last listed, averaged and
+  chained, less what the index already moved while the plan was unlisted (or a returning plan counts
+  the same rise twice). "Rough" = one plan or none listed now, or under half of those tracked.
+- Plans match by name + beds, not code: unique within every pull at all nine complexes (checked
+  2026-12-31), while North Hill's codes changed once and Columbus Station's change every pull.
+- No tooltips (the user's preference): exact prices are in the opened card's Table view. The user chose
+  floorplans only there, no units and no CSV download.
+- The chart sets its own axis ticks: Chart.js's `stepSize` splits the range evenly ($2,167) when it can.
 
 ## Viable units
 

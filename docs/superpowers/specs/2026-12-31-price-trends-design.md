@@ -1,6 +1,6 @@
 # Price trends page: design
 
-Status: waiting for approval (2026-12-31)
+Status: approved and built (2026-12-31)
 
 ## Why
 
@@ -68,7 +68,7 @@ still listed. Its cheapest 2 BR is up 24% since Oct 6, while the same floorplans
   lease of 11+ months. "Listed price" is the same number before specials.
 - **Same-floorplan change:** at each pull, every listed plan is compared with its own last seen price,
   and those changes are averaged with each plan counting equally. The averages are chained from pull
-  to pull. A plan's first appearance changes nothing, and neither does one leaving.
+  to pull, counting a move only once if a plan was unlisted when it happened. A plan's first appearance changes nothing, and neither does one leaving.
 - **Limit:** a plan's price still follows its cheapest unit, so a different unit (floor, move-in date)
   can move the line a little.
 - **Start dates:** each complex's first priced pull. Attain starts Oct 6 (`unit_history_since`),

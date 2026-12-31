@@ -70,7 +70,15 @@ Finished items move to **Done** at the bottom.
 - [ ] **Pet-friendly filter** — Columbus Station splits plans by pet policy ("Pet Friendly" vs
       "Not Pet Friendly"); North Beach lists cats/dogs per unit.
 
+- [ ] **Same-floorplan change on the older charts** — the All units "Trends" card and the complex pages'
+      "Lowest price by bedroom count" chart still follow the cheapest price, so they jump when a cheap
+      plan leases out. Decide after using the Price trends page: switch them, or drop them.
+
 ## Done
+- [x] **Price trends page** (2026-12-31) — a line per 1–2 BR floorplan at each complex, how much the same
+      floorplans changed, and a table of every price at every pull.
+- [x] **Columbus Station floorplan ids** (2026-12-31) — its ids change every pull; plan names are used
+      instead, so its 90-day range and starred floorplans work.
 - [x] **Per-bedroom banner offers** (2026-11-11) — free months can be tied to bedroom counts
       (`beds_free`), size lists like "1 & 2-bedroom" are read, and "moved in by" counts as a
       move-in deadline. Fixed Attain's Nov 2 banner (8 viable units to 3).
