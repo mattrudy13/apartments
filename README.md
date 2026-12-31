@@ -31,6 +31,8 @@ Action then rebuilds and publishes the static dashboard.
   (rent + required fees), with net-of-specials prices and change since the last pull, each
   bedroom size's **90-day low**, each complex's **latest move-in** date, plus trend charts (one
   small chart per complex on a shared scale)
+- **Price trends**: a line per 1–2 BR floorplan at each complex, how much the same floorplans
+  have changed since tracking began, and a table of each floorplan's price at every pull.
 - **Complex page**: current specials and how they were read, floorplans (sortable,
   filterable by bedrooms, starred only, or **viable only**, which is on by default), price per
   sq ft, each plan's 90-day low, the units in each plan with net rent, days listed and price changes, units no longer
