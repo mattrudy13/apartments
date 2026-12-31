@@ -8,6 +8,7 @@
   --text-2: #52514e;
   --text-3: #7a7974;
   --grid: #e8e6e1;
+  --plan-line: #a9a79f;
   --accent: #2a78d6;
   --up: #b42318;      /* price up = worse for a renter */
   --down: #067647;
@@ -20,7 +21,7 @@
   :root:not([data-theme="light"]) {
     color-scheme: dark;
     --bg: #121211; --surface: #1a1a19; --surface-2: #242422; --border: #33332f;
-    --text: #ffffff; --text-2: #c3c2b7; --text-3: #8f8e86; --grid: #2c2c29;
+    --text: #ffffff; --text-2: #c3c2b7; --text-3: #8f8e86; --grid: #2c2c29; --plan-line: #6f6e67;
     --accent: #3987e5; --up: #f97066; --down: #47cd89;
     --warn-bg: #3a2a0a; --warn-text: #f5c66b;
     --series-1: #3987e5; --series-2: #d95926; --series-3: #199e70; --series-4: #c98500;
@@ -30,7 +31,7 @@
 :root[data-theme="dark"] {
   color-scheme: dark;
   --bg: #121211; --surface: #1a1a19; --surface-2: #242422; --border: #33332f;
-  --text: #ffffff; --text-2: #c3c2b7; --text-3: #8f8e86; --grid: #2c2c29;
+  --text: #ffffff; --text-2: #c3c2b7; --text-3: #8f8e86; --grid: #2c2c29; --plan-line: #6f6e67;
   --accent: #3987e5; --up: #f97066; --down: #47cd89;
   --warn-bg: #3a2a0a; --warn-text: #f5c66b;
   --series-1: #3987e5; --series-2: #d95926; --series-3: #199e70; --series-4: #c98500;
@@ -179,7 +180,7 @@ tr.dim td { color: var(--text-3); }
 .specials-sm { position: sticky; left: 0; max-width: min(340px, calc(100vw - 96px)); }
 .specials-sm .badge { white-space: normal; line-height: 1.4; }
 
-/* page tabs (Viable units / All units) */
+/* page tabs */
 nav.tabs { display: flex; gap: 4px; margin-bottom: 12px; border-bottom: 1px solid var(--border); }
 nav.tabs a { padding: 8px 12px; font-size: 14px; font-weight: 600; color: var(--text-2); border-bottom: 2px solid transparent; margin-bottom: -1px; }
 nav.tabs a:hover { color: var(--text); text-decoration: none; }
@@ -225,3 +226,36 @@ tr.breakdown-row.left .expand-detail { position: sticky; left: 0; max-width: min
   /* Long plan names ("Columbus (Phase 3 Pet Friendly)") wrap beside the ▸, star and thumbnail. */
   table.fp-table td.fp-name strong { display: inline-block; vertical-align: middle; white-space: normal; max-width: calc(100% - 100px); line-height: 1.3; }
 }
+
+/* Price trends: a card per complex; the opened one takes the full row and later cards fill the gap it leaves. */
+.trend-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; grid-auto-flow: dense; }
+@media (max-width: 900px) { .trend-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .trend-grid { grid-template-columns: minmax(0, 1fr); } }
+.trend-card { padding: 12px 14px; display: flex; flex-direction: column; scroll-margin-top: 12px; }
+.trend-card:not(.open) { cursor: pointer; }
+.trend-card:not(.open):hover { border-color: var(--text-3); }
+.trend-card.open { grid-column: 1 / -1; display: block; }
+.trend-open-head { cursor: pointer; }
+.trend-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.trend-toggle, .plan-pick { border: 0; background: none; padding: 0; font: inherit; font-weight: 600; color: inherit; text-align: left; cursor: pointer; }
+.trend-toggle::before { content: "▸"; display: inline-block; width: 14px; color: var(--text-3); }
+.trend-toggle[aria-expanded="true"]::before { content: "▾"; }
+.trend-toggle:focus-visible, .plan-pick:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.trend-change { white-space: nowrap; }
+.trend-change .delta { font-size: 15px; font-weight: 650; }
+/* margin-top: auto lines the charts up when a neighbor's text wraps to another line */
+.trend-chart { position: relative; height: 150px; margin-top: auto; padding-top: 8px; }
+.trend-card.open .trend-chart { height: 300px; }
+.chip-gap { width: 8px; }
+.plan-list tr { cursor: pointer; }
+.plan-list td { vertical-align: top; }
+.plan-list td:first-child { white-space: normal; }
+.plan-list tr.picked td { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.plan-pick::before { content: ""; display: inline-block; width: 12px; height: 2px; margin-right: 8px; vertical-align: middle; background: var(--plan-line); }
+.plan-pick[aria-pressed="true"]::before { background: var(--accent); }
+/* Floorplan names stay put while the pulls scroll sideways. */
+.price-table { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; }
+.price-table th:first-child { position: sticky; left: 0; background: var(--surface); border-right: 1px solid var(--border); }
+.price-table tbody th { font-size: 14px; color: var(--text); text-transform: none; letter-spacing: 0; white-space: normal; min-width: 84px; max-width: 150px; }
+.price-table tr:last-child th { border-bottom: 0; }
+.price-table thead tr th { border-bottom: 1px solid var(--border); }

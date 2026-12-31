@@ -262,6 +262,11 @@ function lineChart(canvas, labels, series, { money: isMoney = true, yMin, yMax, 
       plugins: [crosshair],
     });
   };
+  return mountChart(canvas, make);
+}
+
+/** Draws `make()` on the canvas and remembers it, so charts can be redrawn when the color scheme flips. */
+function mountChart(canvas, make) {
   // Re-drawing a canvas (e.g. listed/net toggle) replaces its chart instead of stacking a new one.
   // Drop charts whose canvas left the page (small multiples re-render their grid).
   for (let j = charts.length - 1; j >= 0; j--) {
@@ -1094,9 +1099,197 @@ async function renderComplex() {
   lineChart(canvas, d.dates, series);
 }
 
+// ---------- price trends page ----------
+const DAY = 864e5;
+const dayNum = (iso) => Math.round(Date.parse(iso + "T00:00:00Z") / DAY);
+/** First of each month within [min, max] (day numbers), for the date axis. */
+function monthTicks(min, max) {
+  const out = [], d = new Date(min * DAY);
+  for (let y = d.getUTCFullYear(), m = d.getUTCMonth(); ; m++) {
+    const v = Date.UTC(y, m, 1) / DAY;
+    if (v > max) return out;
+    if (v >= min) out.push({ value: v });
+  }
+}
+
+/**
+ * One line per floorplan on a real date axis (pulls aren't evenly spaced). `picked` is drawn in the
+ * accent color over the gray rest. Dashed where a plan wasn't listed. No tooltip: exact prices are
+ * in the opened card's table.
+ */
+function planChart(canvas, { dates, plans, mode, picked, x, y }) {
+  const xs = dates.map(dayNum), span = y[1] - y[0];
+  // Round dollar labels; Chart.js's own stepSize divides the range evenly instead ($2,167).
+  const step = span > 900 ? 500 : span > 400 ? 200 : 100, yTicks = [];
+  for (let v = Math.ceil(y[0] / step) * step; v <= y[1]; v += step) yTicks.push({ value: v });
+  return mountChart(canvas, () => {
+    const text2 = cssVar("--text-2"), grid = cssVar("--grid"), surface = cssVar("--surface");
+    const accent = cssVar("--accent"), gray = cssVar("--plan-line");
+    return new Chart(canvas, {
+      type: "line",
+      data: {
+        datasets: plans.map((p) => {
+          const v = p[mode], on = p.name === picked, color = on ? accent : gray;
+          const last = v.reduce((acc, val, i) => (val == null ? acc : i), -1);
+          // A price listed for a single pull has no line to show it, so it gets a dot.
+          const radius = v.map((val, i) => (val == null ? 0 : on && i === last ? 4 : v[i - 1] == null && v[i + 1] == null ? 2.5 : 0));
+          return {
+            label: p.name, data: v.map((val, i) => ({ x: xs[i], y: val })), spanGaps: true, order: on ? 0 : 1, clip: false,
+            borderColor: color, backgroundColor: color, borderWidth: on ? 2.5 : 1.5, tension: 0,
+            segment: { borderDash: (c) => (c.p0.skip || c.p1.skip || c.p1DataIndex - c.p0DataIndex > 1 ? [2, 4] : undefined) },
+            pointRadius: radius, pointBorderColor: surface, pointBorderWidth: radius.map((n) => (n > 3 ? 2 : 0)),
+          };
+        }),
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false, animation: false, events: [], layout: { padding: { right: 6 } },  // room for the last dot
+        plugins: { legend: { display: false }, tooltip: { enabled: false } },
+        scales: {
+          x: {
+            type: "linear", min: x[0], max: x[1], grid: { display: false }, border: { color: grid },
+            afterBuildTicks: (axis) => { axis.ticks = monthTicks(axis.min, axis.max); },
+            ticks: { color: text2, maxRotation: 0, callback: (v) => new Date(v * DAY).toLocaleDateString("en-US", { month: "short", timeZone: "UTC" }) },
+          },
+          y: { min: y[0], max: y[1], grid: { color: grid }, border: { display: false },
+            afterBuildTicks: (axis) => { axis.ticks = yTicks.map((t) => ({ ...t })); }, ticks: { color: text2, autoSkip: false, callback: (v) => money(v) } },
+        },
+      },
+    });
+  });
+}
+
+const firstPrice = (values) => values.findIndex((v) => v != null);
+const lastPrice = (values) => values.reduce((acc, v, i) => (v == null ? acc : i), -1);
+/** [min, max] around the plans' prices, rounded out to $50s. */
+function priceRange(plans, mode) {
+  const all = plans.flatMap((p) => p[mode]).filter((v) => v != null);
+  return [Math.floor((Math.min(...all) - 25) / 50) * 50, Math.ceil((Math.max(...all) + 25) / 50) * 50];
+}
+
+/** "▲ 6%" for the same floorplans' change (red up, green down). */
+function trendChangeEl(pct, rough) {
+  const n = Math.round(Math.abs(pct));
+  const cls = n === 0 ? "flat" : pct > 0 ? "up" : "down";
+  return h("span", { class: "trend-change" },
+    h("span", { class: `delta ${cls}` }, n === 0 ? "0%" : `${pct > 0 ? "▲" : "▼"} ${n}%`),
+    rough ? h("span", { class: "muted small" }, " rough") : null);
+}
+
+async function renderTrends() {
+  const { complexes } = await getJSON("data/trends.json");
+  const root = document.getElementById("app");
+  const allDates = complexes.flatMap((c) => c.dates).sort();
+  if (!allDates.length) { add(root, h("p", {}, "No price history yet.")); return; }
+  document.getElementById("updated").textContent = `Last pull ${fmtDate(allDates[allDates.length - 1])}`;
+  // From the start of the first month, so it gets a label too.
+  const x = [dayNum(allDates[0].slice(0, 8) + "01"), Math.max(dayNum(allDates[allDates.length - 1]), dayNum(allDates[0]) + 7)];
+
+  const state = { bed: "1", mode: "net", open: null, view: "chart", picked: null };
+  const controls = h("div", { class: "filters" }), grid = h("div", { class: "trend-grid" }), missing = h("p", { class: "note" });
+
+  /** Listed plans first (cheapest first), then the rest by how recently they were listed. */
+  const sortedPlans = (b) => b.plans.slice().sort((p, q) => {
+    const i = lastPrice(p[state.mode]), j = lastPrice(q[state.mode]);
+    return j - i || p[state.mode][i] - q[state.mode][j];
+  });
+  const cheapestNow = (c, b) => {
+    const [p] = sortedPlans(b);
+    return lastPrice(p[state.mode]) === c.dates.length - 1 ? p : null;
+  };
+
+  function planList(c, plans, pick) {
+    return h("div", { class: "table-scroll" }, h("table", { class: "plan-list" },
+      h("thead", {}, h("tr", {}, h("th", {}, "Floorplan"), h("th", { class: "r" }, "First"), h("th", { class: "r" }, "Latest"), h("th", { class: "r" }, "Change"))),
+      h("tbody", {}, plans.map((p) => {
+        const v = p[state.mode], i = firstPrice(v), j = lastPrice(v), on = p.name === state.picked;
+        return h("tr", { class: on ? "picked" : "", onclick: () => pick(p.name) },
+          h("td", {}, h("button", { type: "button", class: "plan-pick", "aria-pressed": String(on) }, p.name),
+            j < c.dates.length - 1 ? h("div", { class: "muted small" }, `last listed ${shortDate(c.dates[j])}`) : null),
+          h("td", { class: "r num" }, money(v[i]), h("div", { class: "muted small" }, shortDate(c.dates[i]))),
+          h("td", { class: "r num" }, money(v[j])),
+          h("td", { class: "r num" }, v[j] === v[i] ? h("span", { class: "muted" }, "—")
+            : h("span", { class: `delta ${v[j] > v[i] ? "up" : "down"}` }, `${v[j] > v[i] ? "▲" : "▼"} ${money(Math.abs(v[j] - v[i]))}`)));
+      }))));
+  }
+
+  function priceTable(c, plans) {
+    return h("div", { class: "price-table", tabindex: "0", role: "region", "aria-label": `${c.name} prices at every pull` }, h("table", {},
+      h("thead", {}, h("tr", {}, h("th", {}, "Floorplan"), c.dates.map((d) => h("th", { class: "r" }, shortDate(d))))),
+      h("tbody", {}, plans.map((p) => h("tr", {}, h("th", { scope: "row" }, p.name),
+        p[state.mode].map((v) => h("td", { class: `r num ${v == null ? "muted" : ""}` }, v == null ? "–" : money(v))))))));
+  }
+
+  const draw = () => {
+    const chip = (key, value, label) => h("button", { class: "chip", type: "button", "aria-pressed": String(state[key] === value),
+      onclick: () => { if (key === "bed") state.picked = null; state[key] = value; draw(); } }, label);
+    controls.replaceChildren(chip("bed", "1", "1 BR"), chip("bed", "2", "2 BR"), h("span", { class: "chip-gap" }),
+      chip("mode", "net", "After specials"), chip("mode", "listed", "Listed price"));
+
+    const shown = complexes.filter((c) => c.beds[state.bed])
+      .sort((a, b) => a.beds[state.bed].change[state.mode] - b.beds[state.bed].change[state.mode]);
+    const none = complexes.filter((c) => !c.beds[state.bed]).map((c) => c.name);
+    missing.textContent = none.length ? `No ${state.bed} bedroom prices recorded at ${none.join(", ")}.` : "";
+    const shared = shown.length ? priceRange(shown.flatMap((c) => c.beds[state.bed].plans), state.mode) : null;
+
+    const pending = [];  // charts size themselves from their container, so draw once the cards are in the page
+    grid.replaceChildren(...shown.map((c) => {
+      const b = c.beds[state.bed], plans = sortedPlans(b), low = cheapestNow(c, b), isOpen = state.open === c.slug;
+      const toggle = () => {
+        state.open = isOpen ? null : c.slug; state.view = "chart"; state.picked = null;
+        draw();
+        const card = grid.querySelector(`[data-slug="${c.slug}"]`);
+        card.querySelector(".trend-toggle").focus({ preventScroll: true });
+        card.scrollIntoView({ block: "nearest" });
+      };
+      const canvas = h("canvas", { role: "img", "aria-label": `${c.name}: ${state.bed} bedroom price of each floorplan over time` });
+      const head = [
+        h("div", { class: "trend-head" },
+          h("button", { type: "button", class: "trend-toggle", "aria-expanded": String(isOpen) }, c.name),
+          trendChangeEl(b.change[state.mode], b.rough)),
+        h("div", { class: "muted small" },
+          low ? `Cheapest now: ${low.name}, ${money(low[state.mode][c.dates.length - 1])}` : "None listed now"),
+        h("div", { class: "muted small" }, `Since ${shortDate(b.since)} · ${b.listed_now} of ${b.plans.length} plans listed now`,
+          c.fees_known ? null : " · fees not listed",
+          c.stale ? h("span", { class: "badge warn", style: "margin-left:6px" }, "stale") : null),
+      ];
+      if (!isOpen) {
+        pending.push(() => planChart(canvas, { dates: c.dates, plans, mode: state.mode, picked: low && low.name, x, y: shared }));
+        return h("div", { class: "card trend-card", "data-slug": c.slug, onclick: toggle }, head, h("div", { class: "trend-chart" }, canvas));
+      }
+      if (!plans.some((p) => p.name === state.picked)) state.picked = low ? low.name : plans[0].name;
+      const view = (key, label) => h("button", { class: "chip", type: "button", "aria-pressed": String(state.view === key),
+        onclick: () => { state.view = key; draw(); } }, label);
+      const pick = (name) => {
+        state.picked = name;
+        draw();
+        grid.querySelector(".plan-pick[aria-pressed=true]").focus({ preventScroll: true });
+      };
+      if (state.view === "chart") {
+        pending.push(() => planChart(canvas, { dates: c.dates, plans, mode: state.mode, picked: state.picked, x, y: priceRange(plans, state.mode) }));
+      } else {
+        pending.push(() => { const box = grid.querySelector(".price-table"); box.scrollLeft = box.scrollWidth; grid.querySelector(".scroll-hint").hidden = box.scrollWidth <= box.clientWidth; });  // newest pull first
+      }
+      return h("div", { class: "card trend-card open", "data-slug": c.slug },
+        h("div", { class: "trend-open-head", onclick: toggle }, head),
+        h("div", { class: "filters", style: "margin:12px 0" }, view("chart", "Chart"), view("table", "Table"),
+          h("a", { class: "small", href: `complex.html?c=${encodeURIComponent(c.slug)}` }, "Units and specials →")),
+        state.view === "chart"
+          ? [h("div", { class: "trend-chart" }, canvas), h("p", { class: "note" }, "Tap a floorplan to turn its line blue. Dashed means it wasn't listed."), planList(c, plans, pick)]
+          : [priceTable(c, plans), h("p", { class: "note" }, "Cheapest unit of each floorplan at each pull. – means none were listed.", h("span", { class: "scroll-hint" }, " Scroll left for older pulls."))]);
+    }));
+    pending.forEach((f) => f());
+  };
+
+  add(root,
+    h("p", { class: "muted", style: "margin:0" }, "Each line is one floorplan's cheapest unit. Blue is the cheapest plan now. ▲▼ is how much the same floorplans have changed. Tap a complex for its floorplans and exact prices."),
+    controls, grid, missing,
+    h("p", { class: "note" }, "Prices are monthly cost, including required fees where the site lists them, on the cheapest lease of 11 months or more. The change compares each floorplan only with itself, so a cheap plan leasing out doesn't count as an increase. “Rough” means one plan or fewer is listed now, or under half of those tracked."));
+  draw();
+}
+
 // ---------- boot ----------
 const page = document.body.dataset.page;
-(page === "complex" ? renderComplex() : page === "all" ? renderAll() : renderViable()).catch((err) => {
+(page === "complex" ? renderComplex() : page === "all" ? renderAll() : page === "trends" ? renderTrends() : renderViable()).catch((err) => {
   console.error(err);
   document.getElementById("app").append(h("div", { class: "banner" }, `Couldn't load data: ${err.message}`));
 });
