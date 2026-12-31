@@ -16,6 +16,7 @@ still listed. Its cheapest 2 BR is up 24% since Oct 6, while the same floorplans
 - Show each floorplan's price over time in dollars, for 1 and 2 bedrooms at all nine complexes,
   including units over the $1,900 limit.
 - Give each complex one number: how much the same floorplans have changed.
+- Let you read the raw prices behind every line.
 - Work as well on a phone as on desktop.
 
 ## Not included
@@ -25,6 +26,7 @@ still listed. Its cheapest 2 BR is up 24% since Oct 6, while the same floorplans
 - Changes to the existing trend charts on All units and the complex pages. They still show the
   cheapest price, so they still have the problem above.
 - Changes to what gets scraped.
+- Individual units in the table, or a CSV download (Rudy's choice, 2026-12-31).
 
 ## Approaches considered
 
@@ -43,12 +45,15 @@ still listed. Its cheapest 2 BR is up 24% since Oct 6, while the same floorplans
    - One line per floorplan: blue for the cheapest plan now, gray for the rest. All cards share one
      dollar scale.
    - Dashed where a plan wasn't listed, so its price in between is unknown.
-3. **Tap a card** to open it at full width, one at a time, with its own dollar scale.
-   - Under the chart, a list of every floorplan: first price, latest price, change, and "last listed"
+3. **Tap a card** to open it at full width, one at a time, with a Chart / Table switch. It opens on
+   Chart.
+   - **Chart:** its own dollar scale. Under it, a list of every floorplan: first price, latest price, change, and "last listed"
      if it's gone. Tapping a plan turns its line blue. This list names the lines, since Attain has 16
      2 BR plans and that many labels wouldn't fit on a phone.
-   - Tapping the chart picks a pull date, and the list shows each plan's price that day. This replaces
-     a tooltip.
+   - **Table:** the raw prices behind the chart. One row per floorplan, one column per pull, oldest to
+     newest, "–" when none were listed. It opens scrolled to the newest pull, and floorplan names stay
+     in place while it scrolls sideways. It follows the bedroom and price switches. Exact prices are
+     read here, so the chart needs no tooltip.
    - A link to the complex's page.
 4. **Special cases**
    - No plans of that size (North Hill 1 BR): one line at the bottom, not an empty chart.
