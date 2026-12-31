@@ -4,6 +4,7 @@
     site/data/<slug>.json    detail: latest floorplans + units (with effective rent and
                              listing history), price history per floorplan
     site/data/viable.json    every "viable" unit (viable.yaml) across complexes, for the main page
+    site/data/trends.json    each 1-2 BR floorplan's price at every pull, for the price trends page
 """
 from __future__ import annotations
 
@@ -11,6 +12,7 @@ import json
 import re
 from collections import defaultdict
 from datetime import date, timedelta
+from math import exp, log
 from pathlib import Path
 from typing import List, Optional, Tuple
 
@@ -521,6 +523,74 @@ def viable_rows(summary: dict, detail: Optional[dict]) -> List[dict]:
     return rows
 
 
+# ---------- price trends ----------
+
+TREND_BEDS = (1, 2)
+
+
+def same_plan_change(prices: List[dict]) -> List[Optional[float]]:
+    """Percent change since the first pull, comparing each floorplan only with itself. `prices` has
+    one {plan: price} per pull; the result has one value per pull, None when nothing is listed.
+
+    The cheapest price jumps whenever the mix of listed plans changes, so instead each plan's
+    change since it was last listed is averaged (every plan counting equally) and chained onto the
+    running index. A plan arriving or leaving adds nothing. What the index already moved while a
+    plan was unlisted is subtracted, or a returning plan would count the same rise twice. Logs make
+    the steps add up: +10% then -10% isn't zero, but the matching logs are."""
+    index, last_seen, out = 0.0, {}, []
+    for pull in prices:
+        steps = [log(price / last_seen[plan][1]) - (index - last_seen[plan][0])
+                 for plan, price in pull.items() if plan in last_seen]
+        if steps:
+            index += sum(steps) / len(steps)
+        last_seen.update({plan: (index, price) for plan, price in pull.items()})
+        out.append(round((exp(index) - 1) * 100, 1) + 0.0 if pull else None)
+    return out
+
+
+def complex_trends(cfg: dict, history: list, stale: bool = False) -> dict:
+    """Each 1 and 2 BR floorplan's cheapest monthly cost at every pull, after specials ("net") and
+    before ("listed"), plus how much the same plans changed (call prepare_history first). Plans are
+    matched by name and beds, since site ids change (Columbus Station every pull, North Hill once)."""
+    since = str(cfg.get("unit_history_since") or "")
+    history = [(d, s) for d, s in history if d >= since]
+    prices = {bed: {"net": [], "listed": []} for bed in TREND_BEDS}  # one {plan name: price} per pull
+    for _, snap in history:
+        plans = {fp["code"]: fp for fp in snap["floorplans"]}
+        for modes in prices.values():
+            for pulls in modes.values():
+                pulls.append({})
+        for u in snap["units"]:
+            fp = plans.get(u["floorplan_code"], {})
+            if fp.get("beds") not in TREND_BEDS or not u.get("monthly"):
+                continue
+            for mode, price in (("net", u["monthly"]), ("listed", u.get("total_price") or u["price"])):
+                pull = prices[int(fp["beds"])][mode][-1]
+                pull[fp["name"]] = min(price, pull.get(fp["name"], price))
+
+    beds = {}
+    for bed, modes in prices.items():
+        names = sorted({name for pull in modes["net"] for name in pull})
+        if not names:
+            continue
+        listed_now = len(modes["net"][-1])
+        beds[str(bed)] = {
+            "plans": [{"name": n, **{mode: [pull.get(n) for pull in pulls] for mode, pulls in modes.items()}}
+                      for n in names],
+            "change": {mode: next(c for c in reversed(same_plan_change(pulls)) if c is not None)
+                       for mode, pulls in modes.items()},
+            "since": next(d for (d, _), pull in zip(history, modes["net"]) if pull),
+            "listed_now": listed_now,
+            # Too few plans left to call it the complex's trend.
+            "rough": listed_now <= 1 or listed_now * 2 < len(names),
+        }
+    return {
+        "slug": cfg["slug"], "name": cfg["name"], "stale": stale, "dates": [d for d, _ in history],
+        "fees_known": bool(history) and any(u.get("fees_known") for u in history[-1][1]["units"]),
+        "beds": beds,
+    }
+
+
 def build() -> None:
     complexes = yaml.safe_load((ROOT / "complexes.yaml").read_text())["complexes"]
     status_path = ROOT / "data" / "status.json"
@@ -528,10 +598,12 @@ def build() -> None:
     criteria = load_viable_config()
     OUT.mkdir(parents=True, exist_ok=True)
 
-    summary, viable = [], []
+    summary, viable, trends = [], [], []
     for cfg in complexes:
-        s, detail = build_complex(cfg, load_history(cfg["slug"], criteria=criteria), status.get(cfg["slug"], {}), criteria)
+        history = load_history(cfg["slug"], criteria=criteria)
+        s, detail = build_complex(cfg, history, status.get(cfg["slug"], {}), criteria)
         summary.append(s)
+        trends.append(complex_trends(cfg, history, s["stale"]))  # build_complex prepared the history
         viable += viable_rows(s, detail)
         if detail:
             (OUT / f"{cfg['slug']}.json").write_text(json.dumps(detail, separators=(",", ":")))
@@ -539,6 +611,7 @@ def build() -> None:
     (OUT / "summary.json").write_text(json.dumps({"complexes": summary, "viable_criteria": criteria}, indent=1))
     viable.sort(key=lambda r: r["monthly"])
     (OUT / "viable.json").write_text(json.dumps({"criteria": criteria, "units": viable}, separators=(",", ":")))
+    (OUT / "trends.json").write_text(json.dumps({"complexes": trends}, separators=(",", ":")))
     print(f"Built {len(summary)} complexes, {len(viable)} viable units -> {OUT.relative_to(ROOT)}")
 
 
