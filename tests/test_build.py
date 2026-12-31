@@ -342,3 +342,34 @@ def test_latest_move_in_ignores_undated_units():
     assert summary["latest_move_in"] == "2027-01-15"
     summary, _ = build_complex({"slug": "t", "name": "T", "url": "x"}, history(snap([unit("1", 1500, avail=None)])), {"ok": True})
     assert summary["latest_move_in"] is None
+
+
+# ---------- floorplan ids that change every pull (Columbus Station) ----------
+
+def id_snap(plans):
+    """plans: [(code, name, price)], one unit each."""
+    s = snap([unit(str(i), price, code=code) for i, (code, _, price) in enumerate(plans)])
+    s["floorplans"] = [{**s["floorplans"][0], "code": code, "name": name, "rent_min": price, "units_available": 1}
+                       for code, name, price in plans]
+    return s
+
+
+def test_plan_names_replace_ids_that_change_each_pull():
+    h = history(id_snap([("1", "Explorer", 1800)]), id_snap([("2", "Explorer", 1750)]))
+    _, detail = build_complex({"slug": "t", "name": "T", "url": "x", "scraper": "g5"}, h, {"ok": True})
+    fp = detail["floorplans"][0]
+    assert fp["code"] == "Explorer" and detail["units"][0]["floorplan_code"] == "Explorer"
+    assert len(detail["floorplan_history"]["Explorer"]) == 2
+    assert fp["low"]["rent_min"] == 1750 and fp["high"]["rent_min"] == 1800
+
+
+def test_plans_sharing_a_name_keep_their_ids():
+    h = history(id_snap([("1", "Explorer", 1800), ("2", "Explorer", 1900)]))
+    _, detail = build_complex({"slug": "t", "name": "T", "url": "x", "scraper": "g5"}, h, {"ok": True})
+    assert [f["code"] for f in detail["floorplans"]] == ["1", "2"]
+
+
+def test_other_scrapers_keep_their_ids():
+    h = history(id_snap([("1", "Explorer", 1800)]))
+    _, detail = build_complex({"slug": "t", "name": "T", "url": "x", "scraper": "sightmap"}, h, {"ok": True})
+    assert detail["floorplans"][0]["code"] == "1"

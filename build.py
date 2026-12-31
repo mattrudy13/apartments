@@ -207,11 +207,30 @@ def annotate_viable(snap: dict, criteria: dict) -> None:
         fp["viable_units"] = counts.get(fp["code"], 0)
 
 
+# Platforms whose floorplan ids change on every pull, so an id can't link one pull to the next.
+NAME_KEYED_SCRAPERS = {"g5"}
+
+
+def use_plan_names(snap: dict) -> None:
+    """Use floorplan names as their codes. If two plans share a name, the snapshot keeps the
+    site's ids: losing a link between pulls is better than merging two plans."""
+    names = {fp["code"]: fp["name"] for fp in snap["floorplans"]}
+    if len(set(names.values())) < len(snap["floorplans"]):
+        return
+    for fp in snap["floorplans"]:
+        fp["code"] = fp["name"]
+    for u in snap["units"]:
+        u["floorplan_code"] = names.get(u["floorplan_code"], u["floorplan_code"])
+
+
 def prepare_history(cfg: dict, history: list, criteria: Optional[dict] = None) -> list:
-    """Fill price_basis for old snapshots and tag viable units; safe to call twice."""
+    """Fill price_basis for old snapshots, make floorplan codes stable and tag viable units; safe
+    to call twice."""
     basis = getattr(MODULES.get(cfg.get("scraper")), "PRICE_BASIS", "base")
     criteria = criteria if criteria is not None else load_viable_config()
     for _, snap in history:
+        if cfg.get("scraper") in NAME_KEYED_SCRAPERS:
+            use_plan_names(snap)
         # Snapshots from before price_basis existed: use the scraper's declared basis.
         snap["price_basis"] = snap.get("price_basis") or basis
         annotate_viable(snap, criteria)
